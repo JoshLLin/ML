@@ -104,7 +104,7 @@ def setup():
     print("正在准备项目独立环境，首次安装需要联网。", flush=True)
     if not PYTHON.is_file():
         venv.create(ENV, with_pip=True)
-    pip = [str(PYTHON), "-m", "pip", "install"]
+    pip = [str(PYTHON), "-m", "pip", "install", "--timeout", "90"]
     if sys.platform in {"win32", "linux"}:
         subprocess.run(pip + ["torch==2.5.1", "--index-url",
                               "https://download.pytorch.org/whl/cpu"], check=True)
@@ -117,7 +117,7 @@ def main():
     actions.add_argument("--start", action="store_true", help="必要时安装依赖，检查通过后打开 JupyterLab")
     actions.add_argument("--setup", action="store_true", help="准备项目的 .venv 并检查，不打开浏览器")
     args = parser.parse_args()
-    if (args.start or args.setup) and PYTHON.is_file() and Path(sys.prefix).resolve() != ENV:
+    if (args.start or args.setup) and PYTHON.is_file() and Path(sys.prefix).resolve() != ENV.resolve():
         return subprocess.call([str(PYTHON), str(Path(__file__).resolve()), *sys.argv[1:]])
     print(f"Python {sys.version.split()[0]}  {sys.executable}", flush=True)
     if not check_data():
@@ -127,7 +127,11 @@ def main():
         if not (args.start or args.setup):
             print("当前环境未通过。可运行 python check_env.py --setup 准备独立环境。")
             return 1
-        setup()
+        try:
+            setup()
+        except subprocess.CalledProcessError:
+            print("安装中断。检查网络或上方 pip 报错后，重新运行 python check_env.py --setup。")
+            return 1
         if subprocess.call([str(PYTHON), str(Path(__file__).resolve())]):
             return 1
         executable = str(PYTHON)
