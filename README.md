@@ -12,6 +12,22 @@
 | 宋坤远 | 2411241 | |
 | 朱信博 | 2411339 | |
 
+## 快速检查与启动
+
+仓库已包含五份实验数据。克隆仓库，或在 GitHub 选择 **Code → Download ZIP** 并解压整个项目。以下入口与 `final.ipynb` 位于同一目录。
+
+| 需求 | Windows 双击 | 命令行（Windows、macOS、Linux） |
+| --- | --- | --- |
+| 只检查环境和数据 | [check_env.cmd](check_env.cmd) | `python check_env.py` |
+| 检查后打开 Notebook | [start.cmd](start.cmd) | `python check_env.py --start` |
+| 仅准备独立环境并复查 | | `python check_env.py --setup` |
+
+建议使用 **64 位 Python 3.12**，自动安装也支持 Python 3.11。Windows 双击入口优先使用项目的 `.venv`，其次查找可用的 Python。要核对某个指定的 Conda 环境，请先激活它，再运行 `python check_env.py`。
+
+- **只检查**会核对五份数据的 SHA-256，逐项检查依赖能否导入，并用少量合成数据测试统计函数、绘图和 PyTorch 矩阵运算。无需联网，不安装软件，不训练模型。退出码 0 表示通过，1 表示有错误。版本差异会单独提示。
+- **启动**会优先使用可用环境。依赖不齐时，脚本在项目的 `.venv/` 内安装 [指定版本](requirements.txt) 并复查，首次安装需要联网。Windows 和 Linux 的自动安装默认使用 CPU 版 PyTorch，已有可用 CUDA 环境时可直接使用 GPU。
+- **没有 GPU 也可以检查和运行**，CPU 训练耗时更长。JupyterLab 打开后不会自动执行训练。若数据校验失败，请对照下方文件名重新获取对应文件。
+
 ## 实际完成的实验层次及研究方向
 
 完成初级全部任务、中级 a–d 四项改进实验，以及高级 a、b、c 三个研究方向。
@@ -50,22 +66,26 @@
 | 数据处理与建模 | NumPy 1.26.4，pandas 2.2.2，SciPy 1.16.3，scikit-learn 1.5.1 |
 | 绘图与交互 | Matplotlib 3.9.2，JupyterLab 4.5.9，IPython 8.27.0，ipykernel 6.31.0 |
 
-以下命令适用于已安装 Conda 的 Windows 终端。若已配好环境，可直接使用现有内核。
+### 可选的 CUDA 环境
+
+如需使用与本次实验相同的 CUDA 版 PyTorch，可在安装了 Conda 和兼容驱动的 Windows 环境中运行以下命令。
 
 ~~~powershell
 conda create -n ml-final python=3.12.3 -y
 conda activate ml-final
 python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu118
-python -m pip install numpy==1.26.4 pandas==2.2.2 scipy==1.16.3 scikit-learn==1.5.1 matplotlib==3.9.2 jupyterlab==4.5.9 ipython==8.27.0 ipykernel==6.31.0 threadpoolctl==3.5.0
+python -m pip install -r requirements.txt
 python -m ipykernel install --sys-prefix --name ml-final --display-name "Python (ml-final)"
+python check_env.py
+python -m jupyterlab final.ipynb
 ~~~
 
 Notebook 自动检测 CUDA，没有可用 GPU 时使用 CPU。其他平台可参考 [PyTorch 2.5.1 安装说明](https://pytorch.org/get-started/previous-versions/#v251) 选择合适的安装包。硬件或库版本不同可能造成少量数值差异。
 
 ## 复现实验步骤
 
-1. 打开终端，切换到含 `final.ipynb` 的目录，激活所选环境，运行 `jupyter lab`。
-2. 打开 `final.ipynb`，选择 `Python (ml-final)` 或已配好依赖的 Python 内核。重启内核后，按顺序运行全部单元。完整运行会更新 `results/` 下的同名文件，若需保留旧结果，请先备份。
+1. 通过上方快速启动入口打开 `final.ipynb`，或者在仓库根目录激活所选环境后运行 `python -m jupyterlab final.ipynb`。
+2. 自动安装时使用项目环境的 Python 内核。按上方 Conda 命令安装时选择 `Python (ml-final)`。重启内核后，按顺序运行全部单元。完整运行会更新 `results/` 下的同名文件，若需保留旧结果，请先备份。
 3. 第 1–9 节完成数据划分、训练、验证、配置登记及解释分析。只做开发集实验时在第 9 节结束。第 10–12 节集中计算随机留出集指标并比较模型。第 13 节另做跨癌种五折评估，第 14 节汇总结果。
 4. 运行结束后检查下表所列文件。初级、中级、多任务测试指标表分别应有 12、96、90 行数据。跨癌种折外预测表应有 5,457 行。高级权重清单记录各模型的权重路径、任务顺序、最佳轮次及 SHA-256。
 5. 若需复现报告第六章的拟合集补充分析，先完整运行 Notebook，再进入 `project/`，依次执行 `python fit_interpretation.py`、`python prepare.py` 和 `python figures.py`。若只需编译 PDF，现有图表和表格已足够，可直接按 [编译说明](project/README.md) 操作。
