@@ -1,5 +1,5 @@
 """报告的补充复核。仅用拟合行的表达与标签解释已锁定的网络，不更新权重。
-在 project 运行 python fit_interpretation.py，或附加课程数据所在目录参数。
+在 project 运行 python fit_interpretation.py，或传入包含 data 和 results 的实验根目录。
 输出与 Notebook 9.2、9.3 的验证集诊断分开保留。
 """
 from pathlib import Path
@@ -43,12 +43,13 @@ class HardSharedAEMLP(nn.Module):
 out=Path(__file__).resolve().parent/'supplement'
 out.mkdir(exist_ok=True)
 root=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else out.parents[1]
+data=root/'data'
 a=root/'results'/'advanced'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def read(p,**kwargs):return pd.read_csv(p,encoding="utf-8-sig",**kwargs)
 def restrict(file,ids,columns=None,dt=None):
     # 只扫描全表主键，按行号跳过验证和测试分区。
-    path=root/file
+    path=data/file
     keys=read(path,usecols=['model_id']).model_id
     assert keys.is_unique
     skip=(np.flatnonzero(~keys.isin(ids))+1).tolist()
@@ -65,8 +66,8 @@ ids=sp.index[sp.split=='fit'].sort_values()
 assert len(ids)==604 and sp.index.is_unique and len(sp)==944
 tr=read(params,index_col='gene_id',float_precision='round_trip')
 assert len(tr)==2000 and tr.index.is_unique
-gmeta=read(root/'gene_metadata.csv',index_col='gene_id')
-dmeta=read(root/'drug_metadata.csv',index_col='DRUG_ID')
+gmeta=read(data/'gene_metadata.csv',index_col='gene_id')
+dmeta=read(data/'drug_metadata.csv',index_col='DRUG_ID')
 drugs=json.loads(man.task_ids)
 dcols=dmeta.loc[drugs,'LABEL_COLUMN'].tolist()
 labels=restrict('drug_response.csv',ids,['model_id']+dcols)[dcols].to_numpy(dtype=np.float64)

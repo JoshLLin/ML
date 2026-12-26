@@ -9,6 +9,7 @@
 *.rar
 
 # Course data and generated results
+/data/
 /*.csv
 /results/
 /project/supplement/

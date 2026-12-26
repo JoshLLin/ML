@@ -318,9 +318,9 @@ Cisplatin 的第 60 号维度与响应的相关系数为 0.781，与 PPIC 表达
 \key{评价边界}早期版本已查看过相同随机测试分区的结果。本版保留原分区，按当前代码先登记方案再集中评价。重算预测指标可核验现有数值，无法恢复首次留出的独立性。补充归因不参与选型，也不能消除原验证集曾有额外用途的事实。
 
 \subsection{复现实验与生成图表}
-课程提供全部样本数据，未新增外部训练样本。将 \fn{final.ipynb} 与五个文件放入同一目录，即 \fn{expression_matrix.csv}、\fn{drug_response.csv}、\fn{cell_metadata.csv}、\fn{gene_metadata.csv} 及 \fn{drug_metadata.csv}。本次环境为 Windows、Python 3.12.3、PyTorch 2.5.1、NumPy 1.26.4、pandas 2.2.2、SciPy 1.16.3、scikit-learn 1.5.1 和 Matplotlib 3.9.2，使用 NVIDIA GeForce RTX 4060 Laptop GPU。
+课程提供全部样本数据，未新增外部训练样本。在 \fn{final.ipynb} 所在目录下新建 \fn{data} 子目录，放入 \fn{expression_matrix.csv}、\fn{drug_response.csv}、\fn{cell_metadata.csv}、\fn{gene_metadata.csv} 及 \fn{drug_metadata.csv}。本次环境为 Windows、Python 3.12.3、PyTorch 2.5.1、NumPy 1.26.4、pandas 2.2.2、SciPy 1.16.3、scikit-learn 1.5.1 和 Matplotlib 3.9.2，使用 NVIDIA GeForce RTX 4060 Laptop GPU。
 
-在数据目录启动 Jupyter，重启内核并顺序执行可复现原实验。第 10 节集中评分，结果保存在 \fn{results} 下的 \fn{basic}、\fn{intermediate} 和 \fn{advanced} 目录。第六章的拟合集分析另由 \fn{project/fit_interpretation.py} 生成。保留现有记录时可直接使用已保存结果。制表与制图脚本及编译步骤见 \fn{project/README.md}。
+在 Notebook 所在目录启动 Jupyter，重启内核并顺序执行可复现原实验。第 10 节集中评分，结果保存在 \fn{results} 下的 \fn{basic}、\fn{intermediate} 和 \fn{advanced} 目录。第六章的拟合集分析另由 \fn{project/fit_interpretation.py} 生成。保留现有记录时可直接使用已保存结果。制表与制图脚本及编译步骤见 \fn{project/README.md}。
 
 \begingroup
 \small

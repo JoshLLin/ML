@@ -10,10 +10,11 @@ base=Path(__file__).resolve().parent
 W=base/'photos'
 W.mkdir(exist_ok=True)
 F=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else base.parent
+DATA=F/'data'
 B,I,A=[F/'results'/k for k in ('basic','intermediate','advanced')]
 D=[1179,1054,1047,1003,1005,1060]
 def rd(p):return pd.read_csv(p,encoding='utf-8-sig')
-names=rd(F/'drug_metadata.csv').set_index('DRUG_ID').DRUG_NAME.to_dict()
+names=rd(DATA/'drug_metadata.csv').set_index('DRUG_ID').DRUG_NAME.to_dict()
 navy='#263B53';teal='#087873';red='#BD5128';gray='#738599';purple='#664577';pale='#D5DFE5'
 plt.rcParams.update({'font.family':'Microsoft YaHei','font.size':9.2,'axes.labelsize':9.4,'axes.titlesize':10.2,
 'axes.titleweight':'bold','axes.titlepad':6,'axes.spines.top':False,'axes.spines.right':False,
@@ -25,7 +26,7 @@ plt.rcParams.update({'font.family':'Microsoft YaHei','font.size':9.2,'axes.label
 def save(f,n):
  f.savefig(W/(n+'.png'),bbox_inches='tight',pad_inches=.045,facecolor='white')
  plt.close(f)
-Y=rd(F/'drug_response.csv')
+Y=rd(DATA/'drug_response.csv')
 f,ax=plt.subplots(figsize=(7.35,2.45),layout='constrained')
 data=[Y[f'DRUG_{d}'].dropna() for d in D]
 bp=ax.boxplot(data,vert=False,widths=.56,showfliers=True,patch_artist=True,medianprops={'color':'white','linewidth':1.7},

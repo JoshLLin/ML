@@ -4,6 +4,7 @@ import json,sys,textwrap
 import pandas as pd,numpy as np
 W=Path(__file__).resolve().parent
 F=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else W.parent
+DATA=F/'data'
 B,I,A=[F/'results'/p for p in ('basic','intermediate','advanced')]
 T=W/'tables';T.mkdir(exist_ok=True)
 S=W/'snippets';S.mkdir(exist_ok=True)
@@ -19,8 +20,8 @@ def table(k,rows):
 def f(x):return f'{x:.4f}'
 def pm(x):return '$'+f'{x:+.4f}'+'$'
 D=[1179,1054,1047,1003,1005,1060]
-N=rd(F/'drug_metadata.csv').set_index('DRUG_ID').DRUG_NAME
-Y=rd(F/'drug_response.csv').set_index('model_id')
+N=rd(DATA/'drug_metadata.csv').set_index('DRUG_ID').DRUG_NAME
+Y=rd(DATA/'drug_response.csv').set_index('model_id')
 sp=rd(B/'cell_splits.csv').set_index('model_id').split
 rows=[]
 for d in D:
