@@ -1,0 +1,65 @@
+# Local course handout, previous drafts and submission archives
+/综合实验.md
+/机器学习综合实验报告_*.docx
+/机器学习综合实验报告_*.pdf
+/project/逐项核查.md
+/tmp/
+*.zip
+*.7z
+*.rar
+
+# Course data and generated results
+/*.csv
+/results/
+/project/supplement/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Unused files inherited from earlier lab report templates
+/project/style/
+/project/snippets/bandwidth_selection.py
+/project/snippets/bootstrap.py
+/project/snippets/correlated_pair.py
+/project/snippets/decision_rules.py
+/project/snippets/gaussian_estimation.py
+/project/snippets/gradient_descent.py
+/project/snippets/kernel_density.py
+/project/snippets/knn_density.py
+/project/snippets/learning_rate_selection.py
+/project/snippets/preprocessing.py
+/project/snippets/ridge.py
+
+# Local environments, credentials and notebook state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+
+# LaTeX build artifacts
+*.aux
+*.out
+*.log
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
+_minted*/

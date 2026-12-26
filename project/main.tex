@@ -1,0 +1,81 @@
+% !TeX program = xelatex
+% UTF-8.  在本目录运行 latexmk -xelatex main.tex。正文、插图、代码片段均为本地文件。
+\documentclass[a4paper,UTF8,zihao=-4,fontset=windows]{ctexart}
+\usepackage[left=2.3cm,right=2.3cm,top=2.55cm,bottom=2.45cm,headheight=16pt,headsep=15pt,footskip=26pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array,fancyhdr,lastpage,caption,listings}
+\usepackage[table]{xcolor}
+\usepackage{hyperref}
+\setmainfont{Times New Roman}
+\setmonofont{Consolas}[Scale=0.91]
+\definecolor{nku}{HTML}{702B59}
+\definecolor{ink}{HTML}{233B53}
+\definecolor{sea}{HTML}{076C68}
+\definecolor{muted}{HTML}{43566B}
+\definecolor{light}{HTML}{EFF4F7}
+\definecolor{emphrow}{HTML}{E4F3F0}
+\hypersetup{pdftitle={基于高维基因表达数据的癌症药物敏感性预测},pdfauthor={林泽森},pdfsubject={机器学习及应用综合实验报告},bookmarksnumbered=true,colorlinks=true,linkcolor=black,citecolor=sea,urlcolor=sea}
+\urlstyle{same}
+\graphicspath{{photos/}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\kaishu\color{muted}南开大学计算机学院}
+\fancyhead[R]{\small\kaishu\color{muted}机器学习及应用综合实验\quad 药物敏感性预测}
+\fancyfoot[C]{\small\color{muted}\thepage\enspace /\enspace \pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.25pt}
+\ctexset{section={name={,、},number=\chinese{section},aftername={},format=\raggedright\heiti\zihao{3},beforeskip=0pt,afterskip=10pt},
+subsection={name={（,）},number=\chinese{subsection},aftername={},format=\raggedright\heiti\zihao{4},beforeskip=8pt,afterskip=4pt}}
+\setcounter{tocdepth}{1}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{3.2pt}
+\linespread{1.05}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\captionsetup{font=small,labelfont=bf,skip=4pt,justification=centering,hypcap=false}
+\makeatletter
+\newcommand{\rowsfrom}[1]{\@@input #1 }
+\makeatother
+\newcommand{\fig}[4][1]{\par\noindent\begin{minipage}{\linewidth}\centering
+  \includegraphics[width=#1\linewidth]{#2}\captionof{figure}{#3}\label{fig:#4}
+\end{minipage}\par}
+\NewDocumentEnvironment{stats}{m m m +b}{\par\begingroup\noindent\begin{minipage}{\linewidth}
+  \centering\small\captionsetup{position=top}\captionof{table}{#1}\label{tab:#2}
+  \renewcommand{\arraystretch}{1.17}\setlength{\tabcolsep}{4pt}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#3@{}}\toprule\rowcolor{light}
+  #4\bottomrule\end{tabular*}\end{minipage}\endgroup\par}{}
+\newcommand{\remark}[1]{\par{\noindent\small\color{muted}#1\par}}
+\newcommand{\key}[1]{\textbf{#1}\quad}
+\newcommand{\fn}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\dv}{\ensuremath{\Delta\mathrm{RMSE}}}
+\lstset{language=Python,basicstyle=\ttfamily\small,keywordstyle=\color{sea}\bfseries,
+ commentstyle=\color{muted},stringstyle=\color{nku},numbers=left,numberstyle=\scriptsize\color{muted},
+ numbersep=7pt,xleftmargin=1.6em,frame=single,rulecolor=\color{ink!18},backgroundcolor=\color{light!40},
+ framesep=4pt,columns=fullflexible,keepspaces=true,showstringspaces=false,breaklines=true,
+ aboveskip=6pt,belowskip=5pt,tabsize=4}
+\newcommand{\excerpt}[1]{\lstinputlisting{snippets/#1.py}}
+\renewcommand{\contentsname}{目\quad 录}
+\renewcommand{\refname}{参考资料}
+\newcommand{\HRule}{\textcolor{nku}{\rule{.94\linewidth}{.75pt}}}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\centering
+\vspace*{6mm}
+\includegraphics[width=.78\textwidth]{NKU.png}\par
+\vspace{16mm}
+{\huge\kaishu 计算机学院\par}
+\vspace{4mm}
+{\huge\kaishu 机器学习及应用综合实验报告\par}
+\vspace{9mm}
+\HRule\par\vspace{4mm}
+{\Huge\kaishu 基于高维基因表达数据的\par 癌症药物敏感性预测\par}
+\vspace{3mm}\HRule\par
+\vspace{4mm}
+{\large\kaishu 单药回归、多药物联合预测与跨癌种泛化\par}
+\vfill
+{\LARGE\kaishu\renewcommand{\arraystretch}{1.34}
+\begin{tabular}{@{}ll@{}}姓\qquad 名 & 林泽森\\学\qquad 号 & 2413576\\专\qquad 业 & 计算机科学与技术\end{tabular}\par}
+\vfill{\large 2026 年 12 月 18 日\par}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\input{body.tex}
+\end{document}
+
