@@ -29,17 +29,17 @@
 
 ## 数据文件路径
 
-所有路径均相对于 `final.ipynb` 所在的仓库根目录。原始数据来自课程提供的 Cell Model Passports RNA-Seq Summary 和 GDSC2 整理数据。请自行在根目录新建 `data/`，将五份课程 CSV 按以下名称放入。保留原始表头和编码。
+所有路径均相对于 `final.ipynb` 所在的仓库根目录。原始数据来自课程提供的 Cell Model Passports RNA-Seq Summary 和 GDSC2 整理数据。五份文件已包含在 [data/](data/) 目录中。直接克隆仓库或下载仓库 ZIP 并解压即可，无需另行下载数据。
 
 | 相对路径 | 内容 | 对齐字段 |
 | --- | --- | --- |
-| `data/expression_matrix.csv` | 944 个细胞系、41,145 个基因的表达矩阵 | `model_id` |
+| `data/expression_matrix.csv.gz` | 944 个细胞系、41,145 个基因的表达矩阵 | `model_id` |
 | `data/drug_response.csv` | 944 个细胞系、295 种药物的响应矩阵 | `model_id` |
 | `data/cell_metadata.csv` | 细胞系注释和癌种分组 | `model_id` |
 | `data/gene_metadata.csv` | 基因编号与基因符号 | `gene_id` |
 | `data/drug_metadata.csv` | 药物编号、名称、通路与响应列名 | `DRUG_ID` |
 
-`data/`、`results/` 和 `project/` 位于同一级。原始 CSV、训练权重和本地生成的结果不随仓库上传。已有的 Notebook 输出和报告可以直接查看。
+表达矩阵以 gzip 无损压缩。Notebook 和报告脚本直接读取压缩文件，无需安装 Git LFS 或手动解压矩阵。若同目录下已有 `expression_matrix.csv`，程序优先读取该文件。
 
 ## 运行环境
 
@@ -64,7 +64,7 @@ Notebook 自动检测 CUDA，没有可用 GPU 时使用 CPU。其他平台可参
 
 ## 复现实验步骤
 
-1. 准备好上表中的五份 CSV。打开终端，切换到含 `final.ipynb` 的目录，激活所选环境，运行 `jupyter lab`。
+1. 打开终端，切换到含 `final.ipynb` 的目录，激活所选环境，运行 `jupyter lab`。
 2. 打开 `final.ipynb`，选择 `Python (ml-final)` 或已配好依赖的 Python 内核。重启内核后，按顺序运行全部单元。完整运行会更新 `results/` 下的同名文件，若需保留旧结果，请先备份。
 3. 第 1–9 节完成数据划分、训练、验证、配置登记及解释分析。只做开发集实验时在第 9 节结束。第 10–12 节集中计算随机留出集指标并比较模型。第 13 节另做跨癌种五折评估，第 14 节汇总结果。
 4. 运行结束后检查下表所列文件。初级、中级、多任务测试指标表分别应有 12、96、90 行数据。跨癌种折外预测表应有 5,457 行。高级权重清单记录各模型的权重路径、任务顺序、最佳轮次及 SHA-256。

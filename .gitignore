@@ -8,8 +8,13 @@
 *.7z
 *.rar
 
-# Course data and generated results
-/data/
+# Keep local uncompressed copies and generated results out of Git.
+/data/*
+!/data/cell_metadata.csv
+!/data/drug_metadata.csv
+!/data/drug_response.csv
+!/data/expression_matrix.csv.gz
+!/data/gene_metadata.csv
 /*.csv
 /results/
 /project/supplement/

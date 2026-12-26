@@ -50,6 +50,8 @@ def read(p,**kwargs):return pd.read_csv(p,encoding="utf-8-sig",**kwargs)
 def restrict(file,ids,columns=None,dt=None):
     # 只扫描全表主键，按行号跳过验证和测试分区。
     path=data/file
+    if file == 'expression_matrix.csv' and not path.is_file():
+        path=data/'expression_matrix.csv.gz'
     keys=read(path,usecols=['model_id']).model_id
     assert keys.is_unique
     skip=(np.flatnonzero(~keys.isin(ids))+1).tolist()

@@ -1,0 +1,945 @@
+model_id,model_name,data_source,cancer_type
+SIDM00003,M14,Sanger,Melanoma
+SIDM00023,TE-12,Sanger,Esophageal Squamous Cell Carcinoma
+SIDM00040,TMK-1,Sanger,Gastric Carcinoma
+SIDM00041,STS-0421,Sanger,Gastric Carcinoma
+SIDM00042,PL4,Sanger,Pancreatic Carcinoma
+SIDM00043,PCI-4B,Sanger,Head and Neck Carcinoma
+SIDM00044,PCI-30,Sanger,Head and Neck Carcinoma
+SIDM00045,HSC-39,Sanger,Gastric Carcinoma
+SIDM00046,H3255,Broad,Non-Small Cell Lung Carcinoma
+SIDM00047,EMC-BAC-2,Sanger,Non-Small Cell Lung Carcinoma
+SIDM00048,EMC-BAC-1,Sanger,Non-Small Cell Lung Carcinoma
+SIDM00049,DiFi,Sanger,Colorectal Carcinoma
+SIDM00050,CHSA0108,Sanger,Chondrosarcoma
+SIDM00051,CHSA0011,Sanger,Chondrosarcoma
+SIDM00052,HCE-4,Sanger,Esophageal Squamous Cell Carcinoma
+SIDM00053,MZ1-PC,Sanger,Pancreatic Carcinoma
+SIDM00056,K5,Sanger,Thyroid Gland Carcinoma
+SIDM00064,HLE,Sanger,Hepatocellular Carcinoma
+SIDM00077,BICR10,Sanger,Oral Cavity Carcinoma
+SIDM00078,BICR31,Broad,Oral Cavity Carcinoma
+SIDM00079,SK-OV-3,Broad,Ovarian Carcinoma
+SIDM00080,SK-MEL-5,Broad,Melanoma
+SIDM00081,SK-MEL-28,Broad,Melanoma
+SIDM00082,SK-MEL-2,Sanger,Melanoma
+SIDM00083,SF539,Broad,Glioblastoma
+SIDM00084,SF295,Broad,Glioblastoma
+SIDM00085,SF268,Broad,Glioma
+SIDM00086,RXF393,Sanger,Kidney Carcinoma
+SIDM00087,RPMI-8226,Broad,Plasma Cell Myeloma
+SIDM00090,OVCAR-8,Broad,Ovarian Carcinoma
+SIDM00091,OVCAR-5,Sanger,Ovarian Carcinoma
+SIDM00092,OVCAR-4,Broad,Ovarian Carcinoma
+SIDM00094,SN12C,Sanger,Kidney Carcinoma
+SIDM00095,SNB75,Broad,Glioblastoma
+SIDM00096,SR,Sanger,T-Cell Non-Hodgkin's Lymphoma
+SIDM00097,T47D,Broad,Breast Carcinoma
+SIDM00105,OVCAR-3,Broad,Ovarian Carcinoma
+SIDM00107,UACC-62,Broad,Melanoma
+SIDM00108,UACC-257,Broad,Melanoma
+SIDM00111,U251,Sanger,Glioma
+SIDM00112,U031,Sanger,Kidney Carcinoma
+SIDM00113,TK10,Sanger,Kidney Carcinoma
+SIDM00115,PCI-6A,Sanger,Head and Neck Carcinoma
+SIDM00116,NCI-H522,Broad,Non-Small Cell Lung Carcinoma
+SIDM00117,NCI-H322M,Broad,Non-Small Cell Lung Carcinoma
+SIDM00118,HCC2998,Sanger,Colorectal Carcinoma
+SIDM00119,EKVX,Broad,Non-Small Cell Lung Carcinoma
+SIDM00120,DU-145,Sanger,Prostate Carcinoma
+SIDM00121,CCRF-CEM,Sanger,T-Lymphoblastic Leukemia
+SIDM00122,BT-549,Broad,Breast Carcinoma
+SIDM00123,ACHN,Broad,Kidney Carcinoma
+SIDM00124,A498,Broad,Kidney Carcinoma
+SIDM00125,786-0,Broad,Kidney Carcinoma
+SIDM00126,K2,Sanger,Melanoma
+SIDM00127,JHU-022,Sanger,Oral Cavity Carcinoma
+SIDM00128,JHU-011,Sanger,Head and Neck Carcinoma
+SIDM00129,G-MEL,Sanger,Melanoma
+SIDM00130,CFPAC-1,Broad,Pancreatic Carcinoma
+SIDM00132,BxPC-3,Broad,Pancreatic Carcinoma
+SIDM00133,HOP-62,Broad,Non-Small Cell Lung Carcinoma
+SIDM00134,HOP-92,Broad,Non-Small Cell Lung Carcinoma
+SIDM00135,Hs-578-T,Broad,Breast Carcinoma
+SIDM00136,HT-29,Sanger,Colorectal Carcinoma
+SIDM00137,NCI-H3122,Sanger,Non-Small Cell Lung Carcinoma
+SIDM00138,NCI-H23,Broad,Non-Small Cell Lung Carcinoma
+SIDM00139,NCI-H226,Broad,Mesothelioma
+SIDM00140,COLO-792,Broad,Melanoma
+SIDM00142,COLO-684,Broad,Endometrial Carcinoma
+SIDM00143,COLO-668,Broad,Small Cell Lung Carcinoma
+SIDM00144,NCI-H460,Broad,Non-Small Cell Lung Carcinoma
+SIDM00145,MOLT-4,Sanger,T-Lymphoblastic Leukemia
+SIDM00146,MDA-MB-231,Broad,Breast Carcinoma
+SIDM00148,MCF7,Broad,Breast Carcinoma
+SIDM00149,LOXIMVI,Broad,Melanoma
+SIDM00150,KM12,Broad,Colorectal Carcinoma
+SIDM00151,IGROV-1,Broad,Ovarian Carcinoma
+SIDM00156,NB7,Sanger,Neuroblastoma
+SIDM00157,KP-N-YS,Sanger,Neuroblastoma
+SIDM00172,BB30-HNC,Sanger,Head and Neck Carcinoma
+SIDM00174,BB49-HNC,Sanger,Head and Neck Carcinoma
+SIDM00175,CP50-MEL-B,Sanger,Melanoma
+SIDM00176,CHSA8926,Sanger,Chondrosarcoma
+SIDM00179,MZ2-MEL,Sanger,Melanoma
+SIDM00180,LB996-RCC,Sanger,Kidney Carcinoma
+SIDM00181,LB831-BLC,Sanger,Bladder Carcinoma
+SIDM00182,LB771-HNC,Sanger,Head and Neck Carcinoma
+SIDM00183,LB647-SCLC,Sanger,Small Cell Lung Carcinoma
+SIDM00184,LB373-MEL-D,Sanger,Melanoma
+SIDM00185,LB2518-MEL,Sanger,Melanoma
+SIDM00186,LB2241-RCC,Sanger,Kidney Carcinoma
+SIDM00187,LB1047-RCC,Sanger,Kidney Carcinoma
+SIDM00188,HA7-RCC,Sanger,Kidney Carcinoma
+SIDM00190,CP66-MEL,Sanger,Melanoma
+SIDM00191,BB65-RCC,Sanger,Kidney Carcinoma
+SIDM00193,SNU-81,Sanger,Colorectal Carcinoma
+SIDM00194,SNU-61,Broad,Colorectal Carcinoma
+SIDM00195,EW-24,Sanger,Ewing's Sarcoma
+SIDM00196,EW-22,Sanger,Ewing's Sarcoma
+SIDM00197,EW-18,Sanger,Ewing's Sarcoma
+SIDM00198,EW-16,Sanger,Ewing's Sarcoma
+SIDM00199,CS1,Sanger,Chondrosarcoma
+SIDM00200,EW-12,Sanger,Ewing's Sarcoma
+SIDM00201,EW-7,Sanger,Ewing's Sarcoma
+SIDM00202,EW-3,Sanger,Ewing's Sarcoma
+SIDM00203,EW-11,Sanger,Ewing's Sarcoma
+SIDM00205,EW-1,Sanger,Ewing's Sarcoma
+SIDM00206,D-566MG,Sanger,Glioblastoma
+SIDM00207,D-542MG,Sanger,Glioblastoma
+SIDM00208,D-502MG,Sanger,Glioblastoma
+SIDM00209,D-423MG,Sanger,Glioblastoma
+SIDM00210,A2780,Broad,Ovarian Carcinoma
+SIDM00211,ALL-PO,Sanger,B-Lymphoblastic Leukemia
+SIDM00212,CAS-1,Broad,Glioblastoma
+SIDM00213,FTC-133,Broad,Thyroid Gland Carcinoma
+SIDM00214,SNU-407,Sanger,Colorectal Carcinoma
+SIDM00215,SNU-283,Sanger,Colorectal Carcinoma
+SIDM00216,SNU-175,Sanger,Colorectal Carcinoma
+SIDM00217,SNU-1040,Broad,Colorectal Carcinoma
+SIDM00218,RO82-W-1,Sanger,Thyroid Gland Carcinoma
+SIDM00220,OC-314,Broad,Ovarian Carcinoma
+SIDM00222,MPP-89,Broad,Mesothelioma
+SIDM00223,IST-SL1,Sanger,Small Cell Lung Carcinoma
+SIDM00224,IST-MES1,Sanger,Mesothelioma
+SIDM00225,IST-MEL1,Sanger,Melanoma
+SIDM00227,GI-ME-N,Sanger,Neuroblastoma
+SIDM00230,IST-SL2,Sanger,Small Cell Lung Carcinoma
+SIDM00231,NCC010,Sanger,Kidney Carcinoma
+SIDM00232,NCC021,Sanger,Kidney Carcinoma
+SIDM00233,ATN-1,Sanger,T-Lymphoblastic Leukemia
+SIDM00234,TC-YIK,Sanger,Other Solid Cancers
+SIDM00235,RCC10RGB,Broad,Kidney Carcinoma
+SIDM00237,PC-14,Broad,Non-Small Cell Lung Carcinoma
+SIDM00238,OVK-18,Broad,Ovarian Carcinoma
+SIDM00239,OS-RC-2,Broad,Kidney Carcinoma
+SIDM00240,OMC-1,Sanger,Cervical Carcinoma
+SIDM00241,OCUB-M,Sanger,Breast Carcinoma
+SIDM00242,NOS-1,Sanger,Osteosarcoma
+SIDM00243,NEC8,Sanger,Other Solid Cancers
+SIDM00244,NB69,Sanger,Neuroblastoma
+SIDM00245,MS-1,Sanger,Small Cell Lung Carcinoma
+SIDM00247,MKN45,Broad,Gastric Carcinoma
+SIDM00249,TE-15,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00250,TE-4,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00251,TGBC11TKB,Sanger,Gastric Carcinoma
+SIDM00252,TGBC1TKB,Sanger,Biliary Tract Carcinoma
+SIDM00253,NB6,Sanger,Neuroblastoma
+SIDM00254,NB5,Sanger,Neuroblastoma
+SIDM00255,NB17,Sanger,Neuroblastoma
+SIDM00256,NB14,Sanger,Neuroblastoma
+SIDM00257,NB13,Sanger,Neuroblastoma
+SIDM00258,NB12,Sanger,Neuroblastoma
+SIDM00259,NB10,Sanger,Neuroblastoma
+SIDM00260,MKN28,Sanger,Gastric Carcinoma
+SIDM00261,ES8,Sanger,Ewing's Sarcoma
+SIDM00262,ES6,Sanger,Ewing's Sarcoma
+SIDM00263,ES5,Sanger,Ewing's Sarcoma
+SIDM00264,ES4,Sanger,Ewing's Sarcoma
+SIDM00266,ES1,Sanger,Ewing's Sarcoma
+SIDM00267,TGBC24TKB,Sanger,Biliary Tract Carcinoma
+SIDM00269,ES7,Sanger,Ewing's Sarcoma
+SIDM00270,PCI-15A,Sanger,Head and Neck Carcinoma
+SIDM00271,MKN1,Broad,Gastric Carcinoma
+SIDM00272,MDA-MB-453,Broad,Breast Carcinoma
+SIDM00273,GI-1,Broad,Glioblastoma
+SIDM00274,GCIY,Sanger,Gastric Carcinoma
+SIDM00276,ETK-1,Sanger,Biliary Tract Carcinoma
+SIDM00277,EoL-1-cell,Sanger,Acute Myeloid Leukemia
+SIDM00278,EC-GI-10,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00279,ECC12,Broad,Gastric Carcinoma
+SIDM00280,ECC10,Broad,Gastric Carcinoma
+SIDM00281,DJM-1,Sanger,Other Solid Cancers
+SIDM00282,CW-2,Broad,Colorectal Carcinoma
+SIDM00283,CTB-1,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00284,COLO-679,Broad,Melanoma
+SIDM00285,CHP-134,Sanger,Neuroblastoma
+SIDM00286,CHP-126,Broad,Neuroblastoma
+SIDM00287,BALL-1,Sanger,B-Lymphoblastic Leukemia
+SIDM00289,HAL-01,Sanger,B-Lymphoblastic Leukemia
+SIDM00290,HGC-27,Broad,Gastric Carcinoma
+SIDM00291,HMV-II,Sanger,Melanoma
+SIDM00292,LU-165,Sanger,Small Cell Lung Carcinoma
+SIDM00293,LU-139,Sanger,Small Cell Lung Carcinoma
+SIDM00294,LU-135,Sanger,Small Cell Lung Carcinoma
+SIDM00296,LU-134-A,Sanger,Small Cell Lung Carcinoma
+SIDM00297,LC-2-ad,Sanger,Non-Small Cell Lung Carcinoma
+SIDM00299,MFH-ino,Sanger,Other Sarcomas
+SIDM00300,LC-1-sq,Sanger,Squamous Cell Lung Carcinoma
+SIDM00301,KP-4,Broad,Pancreatic Carcinoma
+SIDM00302,KGN,Sanger,Other Solid Cancers
+SIDM00303,JHOS-4,Broad,Ovarian Carcinoma
+SIDM00304,JHOS-3,Sanger,Ovarian Carcinoma
+SIDM00305,JHOS-2,Broad,Ovarian Carcinoma
+SIDM00306,IA-LM,Broad,Non-Small Cell Lung Carcinoma
+SIDM00308,KU812,Sanger,Chronic Myelogenous Leukemia
+SIDM00312,L-363,Broad,Plasma Cell Myeloma
+SIDM00313,L-1236,Broad,Hodgkin's Lymphoma
+SIDM00315,YKG-1,Broad,Glioblastoma
+SIDM00316,YH-13,Sanger,Glioblastoma
+SIDM00317,VMRC-RCZ,Sanger,Kidney Carcinoma
+SIDM00318,VMRC-RCW,Broad,Kidney Carcinoma
+SIDM00319,VMRC-MELG,Sanger,Melanoma
+SIDM00320,VMRC-LCD,Sanger,Non-Small Cell Lung Carcinoma
+SIDM00321,TYK-nu,Broad,Ovarian Carcinoma
+SIDM00322,T-T,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00323,TK,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00324,TGW,Sanger,Neuroblastoma
+SIDM00325,TE-9,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00326,TE-8,Sanger,Esophageal Squamous Cell Carcinoma
+SIDM00327,L-428,Broad,Hodgkin's Lymphoma
+SIDM00328,TE-6,Sanger,Esophageal Squamous Cell Carcinoma
+SIDM00329,L-540,Broad,Hodgkin's Lymphoma
+SIDM00330,LAN-6,Sanger,Neuroblastoma
+SIDM00331,MHH-CALL-2,Broad,B-Lymphoblastic Leukemia
+SIDM00332,MFM-223,Sanger,Breast Carcinoma
+SIDM00333,MFE-319,Broad,Endometrial Carcinoma
+SIDM00334,MFE-296,Broad,Endometrial Carcinoma
+SIDM00335,MFE-280,Broad,Endometrial Carcinoma
+SIDM00336,MEL-JUSO,Broad,Melanoma
+SIDM00337,MEL-HO,Broad,Melanoma
+SIDM00338,ME-1,Broad,Acute Myeloid Leukemia
+SIDM00339,LXF-289,Broad,Non-Small Cell Lung Carcinoma
+SIDM00340,LP-1,Broad,Plasma Cell Myeloma
+SIDM00341,LOU-NH91,Broad,Squamous Cell Lung Carcinoma
+SIDM00342,LOUCY,Broad,T-Lymphoblastic Leukemia
+SIDM00343,LN-405,Sanger,Glioblastoma
+SIDM00344,LCLC-97TM1,Broad,Non-Small Cell Lung Carcinoma
+SIDM00345,LCLC-103H,Broad,Non-Small Cell Lung Carcinoma
+SIDM00346,LAMA-84,Sanger,Chronic Myelogenous Leukemia
+SIDM00347,TE-5,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00348,TE-11,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00349,TE-10,Sanger,Esophageal Squamous Cell Carcinoma
+SIDM00350,SAT,Sanger,Head and Neck Carcinoma
+SIDM00351,SAS,Sanger,Oral Cavity Carcinoma
+SIDM00352,RMG-I,Broad,Ovarian Carcinoma
+SIDM00353,RKN,Broad,Other Sarcomas
+SIDM00354,RERF-LC-Sq1,Broad,Squamous Cell Lung Carcinoma
+SIDM00355,RERF-LC-MS,Broad,Non-Small Cell Lung Carcinoma
+SIDM00356,RERF-LC-KJ,Broad,Non-Small Cell Lung Carcinoma
+SIDM00358,RERF-GC-1B,Broad,Gastric Carcinoma
+SIDM00359,RCM-1,Broad,Colorectal Carcinoma
+SIDM00360,QGP-1,Broad,Other Solid Cancers
+SIDM00362,P32-ISH,Sanger,Burkitt's Lymphoma
+SIDM00363,P31-FUJ,Broad,Acute Myeloid Leukemia
+SIDM00364,P30-OHK,Sanger,B-Lymphoblastic Leukemia
+SIDM00365,SBC-1,Sanger,Small Cell Lung Carcinoma
+SIDM00367,SBC-3,Sanger,Small Cell Lung Carcinoma
+SIDM00368,SBC-5,Broad,Small Cell Lung Carcinoma
+SIDM00369,TE-1,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00370,TALL-1,Broad,T-Lymphoblastic Leukemia
+SIDM00371,SUIT-2,Sanger,Pancreatic Carcinoma
+SIDM00373,SNG-M,Broad,Endometrial Carcinoma
+SIDM00374,SLVL,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00375,SKN-3,Sanger,Head and Neck Carcinoma
+SIDM00376,MHH-CALL-4,Broad,B-Lymphoblastic Leukemia
+SIDM00377,SKN,Sanger,Other Sarcomas
+SIDM00379,SK-MG-1,Sanger,Glioma
+SIDM00380,SKM-1,Broad,Acute Myeloid Leukemia
+SIDM00381,SKG-IIIa,Sanger,Cervical Carcinoma
+SIDM00382,SF126,Broad,Glioblastoma
+SIDM00383,SCH,Sanger,Gastric Carcinoma
+SIDM00384,SCC-3,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00386,MHH-ES-1,Broad,Ewing's Sarcoma
+SIDM00387,MHH-NB-11,Broad,Neuroblastoma
+SIDM00388,MHH-PREB-1,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00389,SU-DHL-10,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00390,SU-DHL-1,Broad,T-Cell Non-Hodgkin's Lymphoma
+SIDM00391,SK-MM-2,Broad,Plasma Cell Myeloma
+SIDM00392,SK-MEL-30,Broad,Melanoma
+SIDM00393,SK-GT-2,Sanger,Gastric Carcinoma
+SIDM00394,SISO,Sanger,Cervical Carcinoma
+SIDM00395,SIMA,Broad,Neuroblastoma
+SIDM00396,SIG-M5,Broad,Acute Myeloid Leukemia
+SIDM00399,SCC90,Sanger,Head and Neck Carcinoma
+SIDM00401,RVH-421,Sanger,Melanoma
+SIDM00402,RT-112,Broad,Bladder Carcinoma
+SIDM00403,RPMI-8402,Broad,T-Lymphoblastic Leukemia
+SIDM00404,SU-DHL-16,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00405,SU-DHL-4,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM00406,SU-DHL-5,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00407,SU-DHL-6,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00410,YT,Sanger,Other Blood Cancers
+SIDM00411,YAPC,Sanger,Pancreatic Carcinoma
+SIDM00412,WSU-NHL,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00413,WSU-DLCL2,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00415,ROS-50,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00416,VAL,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00417,U-266,Sanger,Plasma Cell Myeloma
+SIDM00418,TT2609-C02,Sanger,Thyroid Gland Carcinoma
+SIDM00419,TC-71,Broad,Ewing's Sarcoma
+SIDM00420,SW1710,Sanger,Bladder Carcinoma
+SIDM00421,SUP-M2,Broad,T-Cell Non-Hodgkin's Lymphoma
+SIDM00422,SUP-HD1,Sanger,Hodgkin's Lymphoma
+SIDM00423,SU-DHL-8,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM00424,U-698-M,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00425,OVTOKO,Broad,Ovarian Carcinoma
+SIDM00426,RH-41,Broad,Rhabdomyosarcoma
+SIDM00427,RH-1,Sanger,Ewing's Sarcoma
+SIDM00428,NB4,Broad,Acute Myeloid Leukemia
+SIDM00429,NALM-6,Broad,B-Lymphoblastic Leukemia
+SIDM00431,MOLT-16,Broad,T-Lymphoblastic Leukemia
+SIDM00434,MOLP-8,Broad,Plasma Cell Myeloma
+SIDM00435,MOLM-16,Broad,Acute Myeloid Leukemia
+SIDM00437,MOLM-13,Broad,Acute Myeloid Leukemia
+SIDM00438,MN-60,Sanger,B-Lymphoblastic Leukemia
+SIDM00441,ML-2,Sanger,Acute Myeloid Leukemia
+SIDM00442,ML-1,Broad,Thyroid Gland Carcinoma
+SIDM00443,NU-DUL-1,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM00444,OACM5-1,Sanger,Esophageal Carcinoma
+SIDM00445,OACp4C,Sanger,Esophageal Carcinoma
+SIDM00446,OCI-AML2,Broad,Acute Myeloid Leukemia
+SIDM00447,REH,Broad,B-Lymphoblastic Leukemia
+SIDM00448,RC-K8,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00449,RCH-ACV,Broad,B-Lymphoblastic Leukemia
+SIDM00450,PL-21,Broad,Acute Myeloid Leukemia
+SIDM00451,PF-382,Broad,T-Lymphoblastic Leukemia
+SIDM00453,PA-TU-8988T,Broad,Pancreatic Carcinoma
+SIDM00454,RH-18,Broad,Rhabdomyosarcoma
+SIDM00455,PA-TU-8902,Broad,Pancreatic Carcinoma
+SIDM00457,OPM-2,Broad,Plasma Cell Myeloma
+SIDM00458,OCI-M1,Broad,Acute Myeloid Leukemia
+SIDM00459,OCI-LY7,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00460,OCI-LY-19,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM00461,OCI-AML5,Broad,Acute Myeloid Leukemia
+SIDM00462,OCI-AML3,Broad,Acute Myeloid Leukemia
+SIDM00463,P12-ICHIKAWA,Broad,T-Lymphoblastic Leukemia
+SIDM00465,OVMIU,Sanger,Ovarian Carcinoma
+SIDM00466,OVKATE,Sanger,Ovarian Carcinoma
+SIDM00467,QIMR-WIL,Sanger,Acute Myeloid Leukemia
+SIDM00469,PSN1,Broad,Pancreatic Carcinoma
+SIDM00472,PEO1,Sanger,Ovarian Carcinoma
+SIDM00473,PE-CA-PJ15,Broad,Oral Cavity Carcinoma
+SIDM00474,OV-7,Broad,Ovarian Carcinoma
+SIDM00475,OV-56,Broad,Ovarian Carcinoma
+SIDM00476,OV-17R,Sanger,Ovarian Carcinoma
+SIDM00477,OE33,Broad,Esophageal Carcinoma
+SIDM00478,OE21,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00479,OE19,Broad,Esophageal Carcinoma
+SIDM00480,OAW-42,Broad,Ovarian Carcinoma
+SIDM00481,OAW-28,Broad,Ovarian Carcinoma
+SIDM00482,RPMI-8866,Sanger,Chronic Myelogenous Leukemia
+SIDM00483,SK-GT-4,Sanger,Esophageal Carcinoma
+SIDM00484,TT,Broad,Thyroid Gland Carcinoma
+SIDM00485,BICR22,Broad,Oral Cavity Carcinoma
+SIDM00486,EBC-1,Broad,Squamous Cell Lung Carcinoma
+SIDM00487,CCK-81,Sanger,Colorectal Carcinoma
+SIDM00488,CaR-1,Sanger,Colorectal Carcinoma
+SIDM00489,Ca9-22,Sanger,Oral Cavity Carcinoma
+SIDM00490,Becker,Sanger,Glioma
+SIDM00491,ASH-3,Sanger,Thyroid Gland Carcinoma
+SIDM00492,AM-38,Broad,Glioblastoma
+SIDM00493,NCI-H292,Broad,Other Solid Cancers
+SIDM00494,ABC-1,Broad,Non-Small Cell Lung Carcinoma
+SIDM00495,A3-KAW,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM00496,HTC-C3,Sanger,Thyroid Gland Carcinoma
+SIDM00498,SNU-C5,Sanger,Colorectal Carcinoma
+SIDM00499,22RV1,Broad,Prostate Carcinoma
+SIDM00501,BICR78,Sanger,Oral Cavity Carcinoma
+SIDM00502,A4-Fuk,Broad,B-Lymphoblastic Leukemia
+SIDM00503,FU97,Broad,Gastric Carcinoma
+SIDM00504,MOG-G-UVW,Sanger,Glioma
+SIDM00505,MIA-PaCa-2,Broad,Pancreatic Carcinoma
+SIDM00506,COR-L88,Broad,Small Cell Lung Carcinoma
+SIDM00507,COR-L321,Sanger,Other Solid Cancers
+SIDM00508,COR-L32,Sanger,Squamous Cell Lung Carcinoma
+SIDM00509,COR-L311,Broad,Small Cell Lung Carcinoma
+SIDM00510,COR-L303,Sanger,Small Cell Lung Carcinoma
+SIDM00511,COR-L279,Broad,Small Cell Lung Carcinoma
+SIDM00512,COR-L23,Broad,Non-Small Cell Lung Carcinoma
+SIDM00513,COR-L105,Broad,Non-Small Cell Lung Carcinoma
+SIDM00515,COLO-800,Broad,Melanoma
+SIDM00516,MZ7-mel,Sanger,Melanoma
+SIDM00521,COR-L95,Broad,Small Cell Lung Carcinoma
+SIDM00522,DMS-273,Broad,Small Cell Lung Carcinoma
+SIDM00523,DMS-53,Broad,Small Cell Lung Carcinoma
+SIDM00524,DMS-79,Broad,Small Cell Lung Carcinoma
+SIDM00525,MG-63,Broad,Osteosarcoma
+SIDM00526,MEG-01,Broad,Chronic Myelogenous Leukemia
+SIDM00527,MDST8,Sanger,Colorectal Carcinoma
+SIDM00528,MDA-MB-361,Sanger,Breast Carcinoma
+SIDM00529,MDA-MB-157,Broad,Breast Carcinoma
+SIDM00530,KYAE-1,Sanger,Esophageal Carcinoma
+SIDM00531,HuP-T4,Broad,Pancreatic Carcinoma
+SIDM00532,MOG-G-CCM,Sanger,Glioma
+SIDM00533,HuP-T3,Broad,Pancreatic Carcinoma
+SIDM00534,HT-115,Sanger,Colorectal Carcinoma
+SIDM00535,H-EMC-SS,Sanger,Chondrosarcoma
+SIDM00537,GP5d,Sanger,Colorectal Carcinoma
+SIDM00538,ESO51,Sanger,Esophageal Carcinoma
+SIDM00539,ESO26,Sanger,Esophageal Carcinoma
+SIDM00540,DOK,Sanger,Oral Cavity Carcinoma
+SIDM00541,HT55,Sanger,Colorectal Carcinoma
+SIDM00542,D-392MG,Sanger,Glioblastoma
+SIDM00543,GAK,Sanger,Melanoma
+SIDM00544,GOTO,Sanger,Neuroblastoma
+SIDM00545,Mewo,Broad,Melanoma
+SIDM00547,LU-65,Broad,Non-Small Cell Lung Carcinoma
+SIDM00548,LK-2,Broad,Squamous Cell Lung Carcinoma
+SIDM00549,LC4-1,Sanger,B-Lymphoblastic Leukemia
+SIDM00550,KYSE-50,Sanger,Esophageal Squamous Cell Carcinoma
+SIDM00551,KYSE-220,Sanger,Esophageal Squamous Cell Carcinoma
+SIDM00552,KYM-1,Broad,Rhabdomyosarcoma
+SIDM00553,KY821,Sanger,Acute Myeloid Leukemia
+SIDM00554,KURAMOCHI,Broad,Ovarian Carcinoma
+SIDM00555,KS-1,Broad,Glioblastoma
+SIDM00556,KP-N-YN,Broad,Neuroblastoma
+SIDM00557,KP-N-RT-BM-1,Broad,Neuroblastoma
+SIDM00560,MKN7,Broad,Gastric Carcinoma
+SIDM00561,MLMA,Sanger,Other Blood Cancers
+SIDM00562,MRK-nu-1,Sanger,Breast Carcinoma
+SIDM00564,OVISE,Broad,Ovarian Carcinoma
+SIDM00565,OSC-20,Sanger,Oral Cavity Carcinoma
+SIDM00566,OSC-19,Sanger,Oral Cavity Carcinoma
+SIDM00567,ONS-76,Broad,Other Solid Cancers
+SIDM00568,OCUM-1,Broad,Gastric Carcinoma
+SIDM00569,NY,Sanger,Osteosarcoma
+SIDM00570,NUGC-4,Broad,Gastric Carcinoma
+SIDM00571,KP-3,Broad,Pancreatic Carcinoma
+SIDM00572,NUGC-3,Broad,Gastric Carcinoma
+SIDM00573,no-11,Sanger,Glioblastoma
+SIDM00574,no-10,Sanger,Glioblastoma
+SIDM00575,NMC-G1,Broad,Glioma
+SIDM00576,NKM-1,Sanger,Acute Myeloid Leukemia
+SIDM00577,NH-12,Sanger,Neuroblastoma
+SIDM00578,NB1,Broad,Neuroblastoma
+SIDM00579,NB(TU)1-10,Sanger,Neuroblastoma
+SIDM00580,NOMO-1,Broad,Acute Myeloid Leukemia
+SIDM00581,GB-1,Broad,Glioblastoma
+SIDM00582,KP-2,Broad,Pancreatic Carcinoma
+SIDM00583,KP-1N,Sanger,Pancreatic Carcinoma
+SIDM00584,HuO-3N1,Sanger,Osteosarcoma
+SIDM00585,HuH-7,Broad,Hepatocellular Carcinoma
+SIDM00586,huH-1,Broad,Hepatocellular Carcinoma
+SIDM00587,HuCCT1,Broad,Biliary Tract Carcinoma
+SIDM00588,HSC-4,Broad,Oral Cavity Carcinoma
+SIDM00589,HSC-3,Broad,Oral Cavity Carcinoma
+SIDM00590,HSC-2,Broad,Oral Cavity Carcinoma
+SIDM00591,HO-1-u-1,Sanger,Oral Cavity Carcinoma
+SIDM00592,HO-1-N-1,Sanger,Oral Cavity Carcinoma
+SIDM00594,HEL,Broad,Acute Myeloid Leukemia
+SIDM00596,HEC-1,Sanger,Endometrial Carcinoma
+SIDM00598,HARA,Broad,Squamous Cell Lung Carcinoma
+SIDM00599,HuO9,Sanger,Osteosarcoma
+SIDM00600,IHH-4,Sanger,Thyroid Gland Carcinoma
+SIDM00602,IM-95,Broad,Gastric Carcinoma
+SIDM00603,KOSC-2,Sanger,Head and Neck Carcinoma
+SIDM00604,KON,Sanger,Oral Cavity Carcinoma
+SIDM00606,KNS-62,Sanger,Squamous Cell Lung Carcinoma
+SIDM00607,KNS-42,Broad,Glioblastoma
+SIDM00608,KMS-11,Broad,Plasma Cell Myeloma
+SIDM00609,KMRC-20,Broad,Kidney Carcinoma
+SIDM00611,KMRC-1,Broad,Kidney Carcinoma
+SIDM00612,KINGS-1,Sanger,Glioma
+SIDM00613,KALS-1,Broad,Glioblastoma
+SIDM00614,JHH-7,Broad,Hepatocellular Carcinoma
+SIDM00615,JHH-6,Broad,Hepatocellular Carcinoma
+SIDM00616,JHH-4,Broad,Hepatocellular Carcinoma
+SIDM00617,JHH-2,Broad,Hepatocellular Carcinoma
+SIDM00618,JHH-1,Broad,Hepatocellular Carcinoma
+SIDM00619,KMH-2,Sanger,Thyroid Gland Carcinoma
+SIDM00620,D-336MG,Sanger,Glioblastoma
+SIDM00621,EW-13,Sanger,Ewing's Sarcoma
+SIDM00622,D-247MG,Sanger,Glioblastoma
+SIDM00623,Mo-T,Sanger,Other Blood Cancers
+SIDM00625,MES-SA,Broad,Other Sarcomas
+SIDM00627,ME-180,Sanger,Cervical Carcinoma
+SIDM00628,MDA-MB-468,Broad,Breast Carcinoma
+SIDM00629,MDA-MB-436,Broad,Breast Carcinoma
+SIDM00630,MDA-MB-415,Broad,Breast Carcinoma
+SIDM00631,MDA-MB-330,Sanger,Breast Carcinoma
+SIDM00632,IM-9,Sanger,Non-Cancerous
+SIDM00633,MDA-MB-175-VII,Broad,Breast Carcinoma
+SIDM00637,MC116,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM00638,MS751,Sanger,Cervical Carcinoma
+SIDM00640,MSTO-211H,Broad,Mesothelioma
+SIDM00641,NAMALWA,Broad,Burkitt's Lymphoma
+SIDM00645,NCI-H1355,Broad,Non-Small Cell Lung Carcinoma
+SIDM00646,NCI-H1341,Broad,Small Cell Lung Carcinoma
+SIDM00649,NCI-H1299,Broad,Non-Small Cell Lung Carcinoma
+SIDM00651,NCI-H1155,Broad,Non-Small Cell Lung Carcinoma
+SIDM00652,NCI-H1105,Broad,Small Cell Lung Carcinoma
+SIDM00653,NCI-H1092,Broad,Small Cell Lung Carcinoma
+SIDM00654,NCI-H1048,Broad,Small Cell Lung Carcinoma
+SIDM00655,NCCIT,Sanger,Other Solid Cancers
+SIDM00657,MV-4-11,Broad,Acute Myeloid Leukemia
+SIDM00658,NCI-H1435,Broad,Non-Small Cell Lung Carcinoma
+SIDM00659,M059J,Sanger,Glioblastoma
+SIDM00660,LS-411N,Broad,Colorectal Carcinoma
+SIDM00661,HT,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM00662,Hs-940-T,Broad,Melanoma
+SIDM00663,Hs-939-T,Broad,Melanoma
+SIDM00664,Hs-766T,Broad,Pancreatic Carcinoma
+SIDM00665,Hs-746T,Broad,Gastric Carcinoma
+SIDM00666,Hs-683,Broad,Glioma
+SIDM00667,Hs-633T,Sanger,Other Sarcomas
+SIDM00668,Hs-445,Sanger,Non-Cancerous
+SIDM00669,HPAF-II,Broad,Pancreatic Carcinoma
+SIDM00670,HPAC,Broad,Pancreatic Carcinoma
+SIDM00671,HH,Broad,T-Cell Non-Hodgkin's Lymphoma
+SIDM00672,Hep3B2-1-7,Broad,Hepatocellular Carcinoma
+SIDM00673,HCC70,Broad,Breast Carcinoma
+SIDM00675,HCC38,Broad,Breast Carcinoma
+SIDM00676,HT-1197,Broad,Bladder Carcinoma
+SIDM00677,LS-513,Sanger,Colorectal Carcinoma
+SIDM00678,HT-1376,Broad,Bladder Carcinoma
+SIDM00679,HT-3,Sanger,Cervical Carcinoma
+SIDM00680,LS-180,Sanger,Colorectal Carcinoma
+SIDM00681,LS1034,Broad,Colorectal Carcinoma
+SIDM00683,LNCaP-Clone-FGC,Broad,Prostate Carcinoma
+SIDM00684,LN-229,Broad,Glioblastoma
+SIDM00685,LN-18,Broad,Glioblastoma
+SIDM00686,KLE,Broad,Endometrial Carcinoma
+SIDM00687,KATOIII,Broad,Gastric Carcinoma
+SIDM00688,JSC-1,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00689,JM1,Broad,B-Lymphoblastic Leukemia
+SIDM00690,JHU-029,Sanger,Head and Neck Carcinoma
+SIDM00693,J82,Broad,Bladder Carcinoma
+SIDM00694,HuTu-80,Broad,Other Solid Cancers
+SIDM00695,HT-144,Broad,Melanoma
+SIDM00697,NCI-H1436,Broad,Small Cell Lung Carcinoma
+SIDM00698,NCI-H146,Broad,Small Cell Lung Carcinoma
+SIDM00699,NCI-H2141,Sanger,Small Cell Lung Carcinoma
+SIDM00700,NCI-H2135,Sanger,Non-Small Cell Lung Carcinoma
+SIDM00702,NCI-H2122,Broad,Non-Small Cell Lung Carcinoma
+SIDM00703,NCI-H2110,Broad,Non-Small Cell Lung Carcinoma
+SIDM00704,NCI-H211,Broad,Small Cell Lung Carcinoma
+SIDM00706,NCI-H209,Broad,Small Cell Lung Carcinoma
+SIDM00708,NCI-H2087,Broad,Non-Small Cell Lung Carcinoma
+SIDM00709,NCI-H2085,Broad,Non-Small Cell Lung Carcinoma
+SIDM00710,NCI-H2081,Broad,Small Cell Lung Carcinoma
+SIDM00713,NCI-H2052,Broad,Mesothelioma
+SIDM00715,NCI-H2030,Broad,Non-Small Cell Lung Carcinoma
+SIDM00716,NCI-H2170,Broad,Squamous Cell Lung Carcinoma
+SIDM00718,NCI-H358,Broad,Non-Small Cell Lung Carcinoma
+SIDM00719,NCI-H345,Sanger,Small Cell Lung Carcinoma
+SIDM00720,NCI-H28,Broad,Mesothelioma
+SIDM00721,NCI-H250,Sanger,Small Cell Lung Carcinoma
+SIDM00722,NCI-H2452,Broad,Mesothelioma
+SIDM00723,NCI-H2444,Broad,Non-Small Cell Lung Carcinoma
+SIDM00724,NCI-H2405,Broad,Non-Small Cell Lung Carcinoma
+SIDM00726,NCI-H2347,Broad,Non-Small Cell Lung Carcinoma
+SIDM00727,NCI-H2342,Broad,Non-Small Cell Lung Carcinoma
+SIDM00728,NCI-H2291,Broad,Non-Small Cell Lung Carcinoma
+SIDM00729,NCI-H2228,Broad,Non-Small Cell Lung Carcinoma
+SIDM00730,NCI-H2227,Broad,Small Cell Lung Carcinoma
+SIDM00731,NCI-H2196,Broad,Small Cell Lung Carcinoma
+SIDM00732,D-263MG,Sanger,Glioblastoma
+SIDM00733,NCI-H2171,Broad,Small Cell Lung Carcinoma
+SIDM00734,NCI-H1437,Broad,Non-Small Cell Lung Carcinoma
+SIDM00735,NCI-H2029,Broad,Small Cell Lung Carcinoma
+SIDM00737,NCI-H1770,Sanger,Non-Small Cell Lung Carcinoma
+SIDM00738,NCI-H1755,Broad,Non-Small Cell Lung Carcinoma
+SIDM00739,NCI-H1734,Broad,Non-Small Cell Lung Carcinoma
+SIDM00740,NCI-H1703,Broad,Squamous Cell Lung Carcinoma
+SIDM00741,NCI-H1694,Broad,Small Cell Lung Carcinoma
+SIDM00742,NCI-H1693,Broad,Non-Small Cell Lung Carcinoma
+SIDM00743,NCI-H1666,Broad,Non-Small Cell Lung Carcinoma
+SIDM00744,NCI-H1651,Broad,Non-Small Cell Lung Carcinoma
+SIDM00745,NCI-H1650,Broad,Non-Small Cell Lung Carcinoma
+SIDM00746,NCI-H1648,Broad,Non-Small Cell Lung Carcinoma
+SIDM00747,NCI-H1623,Broad,Non-Small Cell Lung Carcinoma
+SIDM00748,NCI-H1581,Broad,Non-Small Cell Lung Carcinoma
+SIDM00749,NCI-H1573,Broad,Non-Small Cell Lung Carcinoma
+SIDM00750,NCI-H1568,Broad,Non-Small Cell Lung Carcinoma
+SIDM00751,NCI-H1563,Broad,Non-Small Cell Lung Carcinoma
+SIDM00753,NCI-H2023,Broad,Squamous Cell Lung Carcinoma
+SIDM00754,NCI-H1781,Broad,Non-Small Cell Lung Carcinoma
+SIDM00755,NCI-H1793,Broad,Non-Small Cell Lung Carcinoma
+SIDM00756,NCI-H2009,Broad,Non-Small Cell Lung Carcinoma
+SIDM00758,NCI-H1993,Sanger,Non-Small Cell Lung Carcinoma
+SIDM00759,NCI-H1975,Broad,Non-Small Cell Lung Carcinoma
+SIDM00760,NCI-H1963,Broad,Small Cell Lung Carcinoma
+SIDM00761,NCI-H196,Broad,Small Cell Lung Carcinoma
+SIDM00762,NCI-H1944,Broad,Non-Small Cell Lung Carcinoma
+SIDM00763,NCI-H1915,Broad,Non-Small Cell Lung Carcinoma
+SIDM00766,NCI-H1876,Broad,Small Cell Lung Carcinoma
+SIDM00768,NCI-H1869,Broad,Non-Small Cell Lung Carcinoma
+SIDM00769,NCI-H1838,Broad,Non-Small Cell Lung Carcinoma
+SIDM00770,NCI-H1836,Sanger,Small Cell Lung Carcinoma
+SIDM00771,NCI-H1792,Broad,Non-Small Cell Lung Carcinoma
+SIDM00772,HCC2218,Broad,Breast Carcinoma
+SIDM00774,HCC2157,Broad,Breast Carcinoma
+SIDM00776,LS-123,Broad,Colorectal Carcinoma
+SIDM00777,NCI-H508,Broad,Colorectal Carcinoma
+SIDM00778,NCI-H747,Broad,Colorectal Carcinoma
+SIDM00779,NCI-H716,Broad,Colorectal Carcinoma
+SIDM00781,SNU-C2B,Sanger,Colorectal Carcinoma
+SIDM00782,T84,Broad,Colorectal Carcinoma
+SIDM00783,HCT-116,Sanger,Colorectal Carcinoma
+SIDM00785,KG-1,Broad,Acute Myeloid Leukemia
+SIDM00789,HCT-15,Sanger,Colorectal Carcinoma
+SIDM00791,K-562,Broad,Chronic Myelogenous Leukemia
+SIDM00792,NCI-H1688,Sanger,Small Cell Lung Carcinoma
+SIDM00793,EB-3,Sanger,Burkitt's Lymphoma
+SIDM00794,A388,Sanger,Other Solid Cancers
+SIDM00795,A375,Broad,Melanoma
+SIDM00796,A253,Broad,Head and Neck Carcinoma
+SIDM00797,A2058,Broad,Melanoma
+SIDM00798,A204,Broad,Rhabdomyosarcoma
+SIDM00799,A172,Broad,Glioblastoma
+SIDM00801,A101D,Broad,Melanoma
+SIDM00803,769-P,Broad,Kidney Carcinoma
+SIDM00806,HOS,Broad,Osteosarcoma
+SIDM00807,5637,Broad,Bladder Carcinoma
+SIDM00808,JiyoyeP-2003,Sanger,Burkitt's Lymphoma
+SIDM00810,A427,Sanger,Non-Small Cell Lung Carcinoma
+SIDM00812,SW1417,Broad,Colorectal Carcinoma
+SIDM00813,RPMI-6666,Sanger,Non-Cancerous
+SIDM00814,SW13,Sanger,Other Solid Cancers
+SIDM00815,UWB1.289,Sanger,Ovarian Carcinoma
+SIDM00816,RCC-MF,Sanger,Kidney Carcinoma
+SIDM00817,RCC-JW,Sanger,Kidney Carcinoma
+SIDM00818,RCC-JF,Sanger,Kidney Carcinoma
+SIDM00819,RCC-FG2,Sanger,Kidney Carcinoma
+SIDM00820,RCC-ER,Sanger,Kidney Carcinoma
+SIDM00821,RCC-AB,Sanger,Kidney Carcinoma
+SIDM00826,COLO-205,Sanger,Colorectal Carcinoma
+SIDM00828,HT-1080,Broad,Other Sarcomas
+SIDM00829,HL-60,Broad,Acute Myeloid Leukemia
+SIDM00831,Detroit562,Broad,Head and Neck Carcinoma
+SIDM00832,SW948,Sanger,Colorectal Carcinoma
+SIDM00833,SW837,Sanger,Colorectal Carcinoma
+SIDM00834,SW1463,Sanger,Colorectal Carcinoma
+SIDM00835,SW1116,Sanger,Colorectal Carcinoma
+SIDM00837,SW48,Sanger,Colorectal Carcinoma
+SIDM00839,LoVo,Broad,Colorectal Carcinoma
+SIDM00841,SW620,Sanger,Colorectal Carcinoma
+SIDM00842,COLO-320-HSR,Sanger,Colorectal Carcinoma
+SIDM00844,Raji,Broad,Burkitt's Lymphoma
+SIDM00845,Daudi,Broad,Burkitt's Lymphoma
+SIDM00846,HeLa,Sanger,Cervical Carcinoma
+SIDM00847,RD,Broad,Rhabdomyosarcoma
+SIDM00848,A673,Broad,Ewing's Sarcoma
+SIDM00849,A704,Broad,Kidney Carcinoma
+SIDM00850,AGS,Broad,Gastric Carcinoma
+SIDM00852,H4,Broad,Glioma
+SIDM00853,GCT,Broad,Other Sarcomas
+SIDM00854,GA-10,Broad,Burkitt's Lymphoma
+SIDM00855,G-402,Broad,Other Sarcomas
+SIDM00856,G-401,Broad,Other Solid Cancers
+SIDM00857,G-361,Broad,Melanoma
+SIDM00858,G-292-Clone-A141B1,Broad,Osteosarcoma
+SIDM00859,Farage,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00860,FADU,Broad,Head and Neck Carcinoma
+SIDM00861,ES-2,Broad,Ovarian Carcinoma
+SIDM00863,EB2,Sanger,Burkitt's Lymphoma
+SIDM00864,DoTc2-4510,Sanger,Cervical Carcinoma
+SIDM00865,DMS-114,Broad,Small Cell Lung Carcinoma
+SIDM00866,HCC1143,Broad,Breast Carcinoma
+SIDM00867,DBTRG-05MG,Broad,Glioblastoma
+SIDM00870,HCC202,Broad,Breast Carcinoma
+SIDM00872,HCC1954,Broad,Breast Carcinoma
+SIDM00874,HCC1937,Broad,Breast Carcinoma
+SIDM00875,HCC1806,Sanger,Breast Carcinoma
+SIDM00877,HCC1599,Broad,Breast Carcinoma
+SIDM00878,HCC1569,Broad,Breast Carcinoma
+SIDM00879,HCC1500,Broad,Breast Carcinoma
+SIDM00881,HCC1428,Broad,Breast Carcinoma
+SIDM00882,HCC1419,Broad,Breast Carcinoma
+SIDM00884,HCC1395,Broad,Breast Carcinoma
+SIDM00885,HCC1187,Sanger,Breast Carcinoma
+SIDM00886,DB,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM00887,Daoy,Broad,Other Solid Cancers
+SIDM00888,D-283MED,Broad,Other Solid Cancers
+SIDM00889,C-33-A,Sanger,Cervical Carcinoma
+SIDM00890,C32,Broad,Melanoma
+SIDM00892,BT-483,Broad,Breast Carcinoma
+SIDM00893,BT-20,Broad,Breast Carcinoma
+SIDM00895,BC-3,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00896,BC-1,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00898,AU565,Broad,Breast Carcinoma
+SIDM00899,AsPC-1,Broad,Pancreatic Carcinoma
+SIDM00900,ARH-77,Sanger,Non-Cancerous
+SIDM00901,AN3-CA,Broad,Endometrial Carcinoma
+SIDM00903,A549,Broad,Non-Small Cell Lung Carcinoma
+SIDM00905,C-4-I,Sanger,Cervical Carcinoma
+SIDM00907,CA46,Broad,Burkitt's Lymphoma
+SIDM00909,COLO-829,Broad,Melanoma
+SIDM00910,CHP-212,Broad,Neuroblastoma
+SIDM00917,CESS,Sanger,Acute Myeloid Leukemia
+SIDM00918,Caov-4,Broad,Ovarian Carcinoma
+SIDM00919,Caov-3,Broad,Ovarian Carcinoma
+SIDM00920,CAMA-1,Broad,Breast Carcinoma
+SIDM00921,Calu-6,Broad,Non-Small Cell Lung Carcinoma
+SIDM00922,Calu-3,Broad,Non-Small Cell Lung Carcinoma
+SIDM00923,Ca-Ski,Sanger,Cervical Carcinoma
+SIDM00924,ChaGo-K-1,Broad,Other Solid Cancers
+SIDM00925,NCI-H441,Broad,Non-Small Cell Lung Carcinoma
+SIDM00926,NCI-H2172,Broad,Non-Small Cell Lung Carcinoma
+SIDM00927,NCI-H510A,Sanger,Small Cell Lung Carcinoma
+SIDM00928,CAL-85-1,Broad,Breast Carcinoma
+SIDM00929,CAL-78,Sanger,Chondrosarcoma
+SIDM00930,CAL-72,Sanger,Osteosarcoma
+SIDM00931,CAL-62,Broad,Thyroid Gland Carcinoma
+SIDM00932,CAL-54,Broad,Kidney Carcinoma
+SIDM00933,CAL-51,Broad,Breast Carcinoma
+SIDM00934,CAPAN-1,Broad,Pancreatic Carcinoma
+SIDM00935,CAL-39,Sanger,Other Solid Cancers
+SIDM00936,CAL-29,Broad,Bladder Carcinoma
+SIDM00937,CAL-27,Broad,Oral Cavity Carcinoma
+SIDM00938,CAL-148,Broad,Breast Carcinoma
+SIDM00939,CAL-12T,Broad,Non-Small Cell Lung Carcinoma
+SIDM00940,CAL-120,Broad,Breast Carcinoma
+SIDM00941,CAKI-1,Broad,Kidney Carcinoma
+SIDM00942,CAL-33,Broad,Oral Cavity Carcinoma
+SIDM00943,CAPAN-2,Broad,Pancreatic Carcinoma
+SIDM00944,CL-11,Broad,Colorectal Carcinoma
+SIDM00946,DND-41,Sanger,T-Lymphoblastic Leukemia
+SIDM00947,DK-MG,Broad,Glioblastoma
+SIDM00948,DG-75,Sanger,Burkitt's Lymphoma
+SIDM00949,DEL,Broad,T-Cell Non-Hodgkin's Lymphoma
+SIDM00950,DAN-G,Broad,Pancreatic Carcinoma
+SIDM00951,CTV-1,Sanger,T-Lymphoblastic Leukemia
+SIDM00952,CRO-AP2,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM00953,CPC-N,Sanger,Small Cell Lung Carcinoma
+SIDM00954,COLO-824,Sanger,Breast Carcinoma
+SIDM00955,COLO-783,Broad,Melanoma
+SIDM00956,COLO-680N,Broad,Esophageal Squamous Cell Carcinoma
+SIDM00957,COLO-678,Broad,Colorectal Carcinoma
+SIDM00958,CML-T1,Sanger,Chronic Myelogenous Leukemia
+SIDM00961,CADO-ES1,Broad,Ewing's Sarcoma
+SIDM00962,BV-173,Sanger,Chronic Myelogenous Leukemia
+SIDM00963,BT-474,Broad,Breast Carcinoma
+SIDM00964,BPH-1,Sanger,Non-Cancerous
+SIDM00965,NCI-H446,Broad,Small Cell Lung Carcinoma
+SIDM00966,OVCA433,Sanger,Ovarian Carcinoma
+SIDM00967,OVCA420,Sanger,Ovarian Carcinoma
+SIDM00968,Hey,Sanger,Ovarian Carcinoma
+SIDM00969,DOV13,Sanger,Ovarian Carcinoma
+SIDM00970,DSH1,Sanger,Bladder Carcinoma
+SIDM00971,ZR-75-30,Sanger,Breast Carcinoma
+SIDM00973,WM793B,Sanger,Melanoma
+SIDM00974,WM35,Sanger,Melanoma
+SIDM00975,WM278,Sanger,Melanoma
+SIDM00976,WM1552C,Sanger,Melanoma
+SIDM00980,23132-87,Broad,Gastric Carcinoma
+SIDM00981,DOHH-2,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM00982,42-MG-BA,Broad,Glioblastoma
+SIDM00983,647-V,Broad,Bladder Carcinoma
+SIDM00984,BONNA-12,Sanger,Other Blood Cancers
+SIDM00985,BL-41,Broad,Burkitt's Lymphoma
+SIDM00986,BHY,Broad,Head and Neck Carcinoma
+SIDM00987,BHT-101,Broad,Thyroid Gland Carcinoma
+SIDM00988,BFTC-909,Broad,Kidney Carcinoma
+SIDM00989,BFTC-905,Broad,Bladder Carcinoma
+SIDM00990,BEN,Broad,Non-Small Cell Lung Carcinoma
+SIDM00992,B-CPAP,Broad,Thyroid Gland Carcinoma
+SIDM00993,AMO-1,Broad,Plasma Cell Myeloma
+SIDM00994,ALL-SIL,Broad,T-Lymphoblastic Leukemia
+SIDM00995,A431,Sanger,Other Solid Cancers
+SIDM00996,8505C,Broad,Thyroid Gland Carcinoma
+SIDM00997,8305C,Broad,Thyroid Gland Carcinoma
+SIDM00998,8-MG-BA,Broad,Glioblastoma
+SIDM00999,639-V,Broad,Bladder Carcinoma
+SIDM01000,WM-115,Broad,Melanoma
+SIDM01001,DU-4475,Broad,Breast Carcinoma
+SIDM01002,EFM-192A,Broad,Breast Carcinoma
+SIDM01003,KE-37,Broad,T-Lymphoblastic Leukemia
+SIDM01004,KCL-22,Broad,Chronic Myelogenous Leukemia
+SIDM01005,KASUMI-1,Broad,Acute Myeloid Leukemia
+SIDM01006,KARPAS-620,Sanger,Plasma Cell Myeloma
+SIDM01007,KARPAS-45,Sanger,T-Lymphoblastic Leukemia
+SIDM01008,KARPAS-422,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM01009,KELLY,Broad,Neuroblastoma
+SIDM01010,KARPAS-299,Broad,T-Cell Non-Hodgkin's Lymphoma
+SIDM01011,KARPAS-1106P,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM01012,JVM-3,Broad,Other Blood Cancers
+SIDM01013,JVM-2,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM01015,JURL-MK1,Broad,Chronic Myelogenous Leukemia
+SIDM01016,Jurkat,Broad,T-Lymphoblastic Leukemia
+SIDM01017,KARPAS-231,Sanger,B-Lymphoblastic Leukemia
+SIDM01018,KM-H2,Broad,Hodgkin's Lymphoma
+SIDM01019,KMOE-2,Sanger,Acute Myeloid Leukemia
+SIDM01020,KMS-12-BM,Broad,Plasma Cell Myeloma
+SIDM01023,MONO-MAC-6,Broad,Acute Myeloid Leukemia
+SIDM01024,KYSE-70,Broad,Esophageal Squamous Cell Carcinoma
+SIDM01025,KYSE-520,Broad,Esophageal Squamous Cell Carcinoma
+SIDM01026,KYSE-510,Broad,Esophageal Squamous Cell Carcinoma
+SIDM01027,KYSE-450,Broad,Esophageal Squamous Cell Carcinoma
+SIDM01028,KYSE-410,Broad,Esophageal Squamous Cell Carcinoma
+SIDM01029,KYSE-270,Broad,Esophageal Squamous Cell Carcinoma
+SIDM01030,KYSE-180,Broad,Esophageal Squamous Cell Carcinoma
+SIDM01031,KYSE-150,Broad,Esophageal Squamous Cell Carcinoma
+SIDM01032,KYSE-140,Broad,Esophageal Squamous Cell Carcinoma
+SIDM01033,KU-19-19,Broad,Bladder Carcinoma
+SIDM01034,KOPN-8,Broad,B-Lymphoblastic Leukemia
+SIDM01036,JJN-3,Broad,Plasma Cell Myeloma
+SIDM01037,JIMT-1,Broad,Breast Carcinoma
+SIDM01038,JEKO-1,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM01039,JAR,Sanger,Other Solid Cancers
+SIDM01040,FU-OV-1,Broad,Ovarian Carcinoma
+SIDM01041,FLO-1,Sanger,Esophageal Carcinoma
+SIDM01042,EVSA-T,Sanger,Breast Carcinoma
+SIDM01043,ESS-1,Broad,Other Sarcomas
+SIDM01044,EPLC-272H,Broad,Other Solid Cancers
+SIDM01045,EN,Broad,Endometrial Carcinoma
+SIDM01047,EM-2,Sanger,Chronic Myelogenous Leukemia
+SIDM01048,EJM,Broad,Plasma Cell Myeloma
+SIDM01051,EFO-27,Broad,Ovarian Carcinoma
+SIDM01052,EFO-21,Broad,Ovarian Carcinoma
+SIDM01055,GAMG,Broad,Glioblastoma
+SIDM01056,EFM-19,Broad,Breast Carcinoma
+SIDM01057,GDM-1,Broad,Acute Myeloid Leukemia
+SIDM01058,GRANTA-519,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM01059,IPC-298,Broad,Melanoma
+SIDM01060,IGR-1,Broad,Melanoma
+SIDM01062,HDQ-P1,Broad,Breast Carcinoma
+SIDM01064,HDLM-2,Sanger,Hodgkin's Lymphoma
+SIDM01066,IGR-37,Broad,Melanoma
+SIDM01067,HCC-827,Broad,Non-Small Cell Lung Carcinoma
+SIDM01068,HCC-78,Broad,Non-Small Cell Lung Carcinoma
+SIDM01069,HCC-44,Broad,Non-Small Cell Lung Carcinoma
+SIDM01070,HCC-366,Broad,Non-Small Cell Lung Carcinoma
+SIDM01071,HCC-33,Broad,Small Cell Lung Carcinoma
+SIDM01072,HCC-15,Broad,Squamous Cell Lung Carcinoma
+SIDM01073,HC-1,Sanger,Other Blood Cancers
+SIDM01076,697,Broad,B-Lymphoblastic Leukemia
+SIDM01077,VCaP,Broad,Prostate Carcinoma
+SIDM01078,SHP-77,Broad,Small Cell Lung Carcinoma
+SIDM01079,SH-4,Broad,Melanoma
+SIDM01080,SCC-9,Broad,Oral Cavity Carcinoma
+SIDM01081,SCC-4,Broad,Oral Cavity Carcinoma
+SIDM01082,SCC-25,Broad,Oral Cavity Carcinoma
+SIDM01083,SCC-15,Broad,Oral Cavity Carcinoma
+SIDM01084,Saos-2,Broad,Osteosarcoma
+SIDM01085,RT4,Broad,Bladder Carcinoma
+SIDM01086,RS4-11,Broad,B-Lymphoblastic Leukemia
+SIDM01087,RPMI-7951,Broad,Melanoma
+SIDM01088,RL95-2,Broad,Endometrial Carcinoma
+SIDM01089,RL,Broad,B-Cell Non-Hodgkin's Lymphoma
+SIDM01090,RKO,Sanger,Colorectal Carcinoma
+SIDM01092,RF-48,Sanger,B-Cell Non-Hodgkin's Lymphoma
+SIDM01093,SiHa,Sanger,Cervical Carcinoma
+SIDM01095,SJRH30,Sanger,Rhabdomyosarcoma
+SIDM01096,SK-CO-1,Broad,Colorectal Carcinoma
+SIDM01097,SK-PN-DW,Sanger,Other Solid Cancers
+SIDM01098,SK-N-SH,Sanger,Neuroblastoma
+SIDM01099,SK-N-FI,Broad,Neuroblastoma
+SIDM01100,SK-N-DZ,Broad,Neuroblastoma
+SIDM01101,SK-N-AS,Broad,Neuroblastoma
+SIDM01102,WIL2-NS,Sanger,Non-Cancerous
+SIDM01103,SK-MES-1,Broad,Squamous Cell Lung Carcinoma
+SIDM01104,SK-MEL-31,Broad,Melanoma
+SIDM01105,SK-MEL-3,Broad,Melanoma
+SIDM01106,SK-MEL-24,Broad,Melanoma
+SIDM01107,SK-MEL-1,Broad,Melanoma
+SIDM01109,SK-LMS-1,Broad,Other Sarcomas
+SIDM01110,SK-HEP-1,Broad,Hepatocellular Carcinoma
+SIDM01111,SK-ES-1,Broad,Ewing's Sarcoma
+SIDM01112,SJSA-1,Broad,Osteosarcoma
+SIDM01113,SK-UT-1,Broad,Other Sarcomas
+SIDM01114,PWR-1E,Sanger,Non-Cancerous
+SIDM01116,NCI-H810,Broad,Non-Small Cell Lung Carcinoma
+SIDM01117,NCI-H748,Sanger,Small Cell Lung Carcinoma
+SIDM01118,NCI-H740,Sanger,Small Cell Lung Carcinoma
+SIDM01119,NCI-H727,Broad,Other Solid Cancers
+SIDM01120,NCI-H720,Sanger,Other Solid Cancers
+SIDM01121,NCI-H69,Broad,Small Cell Lung Carcinoma
+SIDM01122,NCI-H661,Sanger,Non-Small Cell Lung Carcinoma
+SIDM01123,NCI-H660,Broad,Prostate Carcinoma
+SIDM01124,NCI-H650,Broad,Non-Small Cell Lung Carcinoma
+SIDM01125,NCI-H647,Broad,Non-Small Cell Lung Carcinoma
+SIDM01126,NCI-H64,Sanger,Small Cell Lung Carcinoma
+SIDM01127,NCI-H596,Broad,Non-Small Cell Lung Carcinoma
+SIDM01128,NCI-H526,Broad,Small Cell Lung Carcinoma
+SIDM01129,NCI-H524,Broad,Small Cell Lung Carcinoma
+SIDM01130,NCI-H520,Broad,Squamous Cell Lung Carcinoma
+SIDM01131,NCI-H82,Broad,Small Cell Lung Carcinoma
+SIDM01132,PFSK-1,Sanger,Other Solid Cancers
+SIDM01133,NCI-H835,Sanger,Other Solid Cancers
+SIDM01134,NCI-H841,Broad,Small Cell Lung Carcinoma
+SIDM01135,PANC-10-05,Broad,Pancreatic Carcinoma
+SIDM01136,PANC-08-13,Broad,Pancreatic Carcinoma
+SIDM01137,PANC-04-03,Broad,Pancreatic Carcinoma
+SIDM01138,PANC-03-27,Broad,Pancreatic Carcinoma
+SIDM01139,PANC-02-03,Broad,Pancreatic Carcinoma
+SIDM01140,PA-1,Sanger,Ovarian Carcinoma
+SIDM01141,OV-90,Broad,Ovarian Carcinoma
+SIDM01144,SNU-5,Broad,Gastric Carcinoma
+SIDM01145,SNU-16,Sanger,Gastric Carcinoma
+SIDM01146,SNU-1,Sanger,Gastric Carcinoma
+SIDM01147,NCI-N87,Broad,Gastric Carcinoma
+SIDM01148,NCI-H929,Broad,Plasma Cell Myeloma
+SIDM01149,NCI-H847,Sanger,Small Cell Lung Carcinoma
+SIDM01150,NCI-H838,Broad,Non-Small Cell Lung Carcinoma
+SIDM01154,SUP-T1,Broad,T-Lymphoblastic Leukemia
+SIDM01155,SW1088,Sanger,Glioma
+SIDM01156,SW1271,Broad,Small Cell Lung Carcinoma
+SIDM01157,SW954,Sanger,Other Solid Cancers
+SIDM01159,SW872,Sanger,Other Sarcomas
+SIDM01160,SW780,Sanger,Bladder Carcinoma
+SIDM01161,SW982,Sanger,Other Sarcomas
+SIDM01162,SW156,Sanger,Kidney Carcinoma
+SIDM01163,SW1573,Sanger,Non-Small Cell Lung Carcinoma
+SIDM01164,SW1783,Broad,Glioma
+SIDM01165,SW1990,Broad,Pancreatic Carcinoma
+SIDM01168,SW626,Sanger,Colorectal Carcinoma
+SIDM01169,TOV-21G,Broad,Ovarian Carcinoma
+SIDM01170,TOV-112D,Broad,Ovarian Carcinoma
+SIDM01171,T98G,Broad,Glioblastoma
+SIDM01172,THP-1,Broad,Acute Myeloid Leukemia
+SIDM01173,TE-441-T,Sanger,Rhabdomyosarcoma
+SIDM01174,SW756,Sanger,Cervical Carcinoma
+SIDM01175,SW684,Sanger,Other Sarcomas
+SIDM01176,SUP-B15,Broad,B-Lymphoblastic Leukemia
+SIDM01177,SUP-B8,Sanger,B-Lymphoblastic Leukemia
+SIDM01178,SW962,Sanger,Other Solid Cancers
+SIDM01179,VA-ES-BJ,Sanger,Other Sarcomas
+SIDM01180,SNU-387,Broad,Hepatocellular Carcinoma
+SIDM01181,SNU-398,Broad,Hepatocellular Carcinoma
+SIDM01182,UM-UC-3,Broad,Bladder Carcinoma
+SIDM01183,UMC-11,Sanger,Other Solid Cancers
+SIDM01184,T24,Broad,Bladder Carcinoma
+SIDM01185,U-CH2,Sanger,Other Solid Cancers
+SIDM01186,UACC-893,Broad,Breast Carcinoma
+SIDM01187,UACC-812,Sanger,Breast Carcinoma
+SIDM01188,SU8686,Broad,Pancreatic Carcinoma
+SIDM01189,U-87-MG,Broad,Glioblastoma
+SIDM01190,TCCSUP,Broad,Bladder Carcinoma
+SIDM01191,U-2-OS,Broad,Osteosarcoma
+SIDM01193,U-118-MG,Broad,Glioma
+SIDM01194,SNU-449,Broad,Hepatocellular Carcinoma
+SIDM01197,SNU-C1,Sanger,Colorectal Carcinoma
+SIDM01198,ST486,Sanger,Burkitt's Lymphoma
+SIDM01199,SNU-423,Broad,Hepatocellular Carcinoma
+SIDM01203,NTERA-2-cl-D1,Sanger,Other Solid Cancers
+SIDM01205,TUR,Sanger,Acute Myeloid Leukemia
+SIDM01206,IMR-5,Sanger,Neuroblastoma
+SIDM01210,KNS-81-FD,Sanger,Glioblastoma
+SIDM01217,MY-M12,Sanger,Other Blood Cancers
+SIDM01218,JEG-3,Sanger,Other Solid Cancers
+SIDM01220,LNZTA3WT4,Sanger,Glioma
+SIDM01228,CHL-1,Sanger,Melanoma
+SIDM01229,BE2-M17,Sanger,Neuroblastoma
+SIDM01233,C2BBe1,Sanger,Colorectal Carcinoma
+SIDM01237,C3A,Sanger,Hepatocellular Carcinoma
+SIDM01240,451Lu,Sanger,Melanoma
+SIDM01242,MMAc-SF,Sanger,Melanoma
+SIDM01245,BE-13,Sanger,T-Lymphoblastic Leukemia
+SIDM01246,MC-IXC,Sanger,Ewing's Sarcoma
+SIDM01247,Ramos-2G6-4C10,Sanger,Burkitt's Lymphoma
+SIDM01248,CGTH-W-1,Sanger,Thyroid Gland Carcinoma
+SIDM01251,H9,Sanger,T-Cell Non-Hodgkin's Lymphoma
+SIDM01259,GR-ST,Sanger,B-Lymphoblastic Leukemia
+SIDM01265,MM1S,Broad,Plasma Cell Myeloma

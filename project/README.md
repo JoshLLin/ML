@@ -14,7 +14,7 @@ latexmk -xelatex -interaction=nonstopmode -halt-on-error -no-shell-escape main.t
 
 ## 用现有结果重建图表
 
-脚本默认将本目录的父目录作为实验根目录。该目录包含 `final.ipynb` 和 [实验说明](../README.md)。请将五份课程 CSV 放在根目录的 `data/` 中。重建图表还需先用 Notebook 生成 `results/basic`、`results/intermediate`、`results/advanced`。本机 Python 为 `D:\Users\Lenovo\anaconda3\python.exe`。以下命令只更新本报告中的文件。若只要编译 PDF，可略过整段。
+脚本默认将本目录的父目录作为实验根目录。该目录包含 `final.ipynb` 和 [实验说明](../README.md)。仓库的 `data/` 已含五份输入，脚本可直接读取 `expression_matrix.csv.gz`，也兼容本地已有的 `expression_matrix.csv`。重建图表还需先用 Notebook 生成 `results/basic`、`results/intermediate`、`results/advanced`。本机 Python 为 `D:\Users\Lenovo\anaconda3\python.exe`。以下命令只更新本报告中的文件。若只要编译 PDF，可略过整段。
 
 ~~~powershell
 $python = 'D:\Users\Lenovo\anaconda3\python.exe'
