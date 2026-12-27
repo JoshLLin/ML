@@ -12,21 +12,50 @@
 | 宋坤远 | 2411241 | |
 | 朱信博 | 2411339 | |
 
-## 快速检查与启动
+## 部署与启动
 
-仓库已包含五份实验数据。克隆仓库，或在 GitHub 选择 **Code → Download ZIP** 并解压整个项目。以下入口与 `final.ipynb` 位于同一目录。
+克隆仓库，或在 GitHub 选择 **Code → Download ZIP** 并解压整个项目。五份数据已放在 [data/](data/) 中。以下命令都在 `final.ipynb` 所在目录执行。两种方式任选其一，启动后均不会自动训练。
+
+### 快速部署
+
+建议使用 **64 位 Python 3.12**，也支持 3.11。在 Windows 上，进入解压后的项目目录，双击 **[start.cmd](start.cmd)** 即可检查环境并打开实验。只想核对数据和依赖时，双击 **[check_env.cmd](check_env.cmd)**。
 
 | 需求 | Windows 双击 | 命令行（Windows、macOS、Linux） |
 | --- | --- | --- |
 | 只检查环境和数据 | [check_env.cmd](check_env.cmd) | `python check_env.py` |
 | 检查后打开 Notebook | [start.cmd](start.cmd) | `python check_env.py --start` |
-| 仅准备独立环境并复查 | | `python check_env.py --setup` |
+| 仅准备独立环境并复查 | 使用右侧命令 | `python check_env.py --setup` |
 
-建议使用 **64 位 Python 3.12**，自动安装也支持 Python 3.11。Windows 双击入口优先使用项目的 `.venv`，其次查找可用的 Python。要核对某个指定的 Conda 环境，请先激活它，再运行 `python check_env.py`。
+如果系统使用 `python3` 命令，请把表中的 `python` 换成 `python3`。
 
 - **只检查**会核对五份数据的 SHA-256，逐项检查依赖能否导入，并用少量合成数据测试统计函数、绘图和 PyTorch 矩阵运算。无需联网，不安装软件，不训练模型。退出码 0 表示通过，1 表示有错误。版本差异会单独提示。
-- **启动**会优先使用可用环境。依赖不齐时，脚本在项目的 `.venv/` 内安装 [指定版本](requirements.txt) 并复查，首次安装需要联网。Windows 和 Linux 的自动安装默认使用 CPU 版 PyTorch，已有可用 CUDA 环境时可直接使用 GPU。
-- **没有 GPU 也可以检查和运行**，CPU 训练耗时更长。JupyterLab 打开后不会自动执行训练。若数据校验失败，请对照下方文件名重新获取对应文件。
+- **启动**时优先使用项目的 `.venv/`，没有该目录时检查当前 Python。依赖不齐时，脚本会在 `.venv/` 中安装 [指定版本](requirements.txt) 并复查，首次安装需要联网。Windows 和 Linux 自动安装 CPU 版 PyTorch。已有可用 CUDA 环境时可直接用它启动。
+- **检查通过**时终端显示“数据和基本运算检查通过”。若下载中断，恢复网络后重新运行 `python check_env.py --setup`，再启动。若数据校验失败，请对照下方文件名重新获取对应文件。
+
+### 手动部署（Conda）
+
+**已有可用环境**时，在 Anaconda Prompt 或已配置 Conda 的终端中运行 `conda activate 环境名`，将“环境名”换成实际名称。执行下面的检查命令，通过后启动 JupyterLab，打开 `final.ipynb` 并选择该环境的内核。
+
+~~~shell
+python check_env.py
+jupyter lab
+~~~
+
+**从头复现原实验环境**时，在装有 Conda 和兼容 NVIDIA 驱动的 Windows 电脑上执行以下命令。这里使用原实验的 Python 3.12.3 和 CUDA 11.8 版 PyTorch，其余依赖版本见 [requirements.txt](requirements.txt)。
+
+~~~powershell
+conda create -n ml-final python=3.12.3 -y
+conda activate ml-final
+python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu118
+python -m pip install -r requirements.txt
+python -m ipykernel install --sys-prefix --name ml-final --display-name "Python (ml-final)"
+python check_env.py
+python -m jupyterlab final.ipynb
+~~~
+
+在 JupyterLab 中选择 **Python (ml-final)** 内核。以后只需在仓库根目录运行 `conda activate ml-final` 和 `python -m jupyterlab final.ipynb`。
+
+没有 NVIDIA GPU 的 Windows 或 Linux 电脑可将上方安装 PyTorch 命令中的 `/whl/cu118` 换成 `/whl/cpu`。其他平台可参考 [PyTorch 2.5.1 安装说明](https://pytorch.org/get-started/previous-versions/#v251)。Notebook 自动检测 CUDA，没有可用 GPU 时使用 CPU，完整训练耗时会更长。
 
 ## 实际完成的实验层次及研究方向
 
@@ -66,26 +95,12 @@
 | 数据处理与建模 | NumPy 1.26.4，pandas 2.2.2，SciPy 1.16.3，scikit-learn 1.5.1 |
 | 绘图与交互 | Matplotlib 3.9.2，JupyterLab 4.5.9，IPython 8.27.0，ipykernel 6.31.0 |
 
-### 可选的 CUDA 环境
-
-如需使用与本次实验相同的 CUDA 版 PyTorch，可在安装了 Conda 和兼容驱动的 Windows 环境中运行以下命令。
-
-~~~powershell
-conda create -n ml-final python=3.12.3 -y
-conda activate ml-final
-python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu118
-python -m pip install -r requirements.txt
-python -m ipykernel install --sys-prefix --name ml-final --display-name "Python (ml-final)"
-python check_env.py
-python -m jupyterlab final.ipynb
-~~~
-
-Notebook 自动检测 CUDA，没有可用 GPU 时使用 CPU。其他平台可参考 [PyTorch 2.5.1 安装说明](https://pytorch.org/get-started/previous-versions/#v251) 选择合适的安装包。硬件或库版本不同可能造成少量数值差异。
+硬件或库版本不同可能造成少量数值差异。
 
 ## 复现实验步骤
 
-1. 通过上方快速启动入口打开 `final.ipynb`，或者在仓库根目录激活所选环境后运行 `python -m jupyterlab final.ipynb`。
-2. 自动安装时使用项目环境的 Python 内核。按上方 Conda 命令安装时选择 `Python (ml-final)`。重启内核后，按顺序运行全部单元。完整运行会更新 `results/` 下的同名文件，若需保留旧结果，请先备份。
+1. 按[部署与启动](#部署与启动)中的任一方式打开 `final.ipynb`。快速部署时使用项目环境的 Python 内核，手动配置时选择对应的 Conda 内核。只核对已有输出时，直接查看即可。
+2. 需要重新训练时，在 JupyterLab 的 **Kernel** 菜单选择 **Restart Kernel and Run All Cells**，按顺序运行全部单元。完整运行会更新 `results/` 下的同名文件，若需保留旧结果，请先备份。
 3. 第 1–9 节完成数据划分、训练、验证、配置登记及解释分析。只做开发集实验时在第 9 节结束。第 10–12 节集中计算随机留出集指标并比较模型。第 13 节另做跨癌种五折评估，第 14 节汇总结果。
 4. 运行结束后检查下表所列文件。初级、中级、多任务测试指标表分别应有 12、96、90 行数据。跨癌种折外预测表应有 5,457 行。高级权重清单记录各模型的权重路径、任务顺序、最佳轮次及 SHA-256。
 5. 若需复现报告第六章的拟合集补充分析，先完整运行 Notebook，再进入 `project/`，依次执行 `python fit_interpretation.py`、`python prepare.py` 和 `python figures.py`。若只需编译 PDF，现有图表和表格已足够，可直接按 [编译说明](project/README.md) 操作。
