@@ -1,0 +1,12 @@
+[
+  {
+    "phase": "nested",
+    "bootstrap_max_error": 9.93129189996722e-17,
+    "passed": true
+  },
+  {
+    "phase": "primary",
+    "bootstrap_max_error": 8.803721640582296e-17,
+    "passed": true
+  }
+]

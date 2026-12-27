@@ -1,0 +1,12 @@
+[
+  {
+    "repeated": false,
+    "identical_predictions_zero": true,
+    "perfect_prediction_known_delta": true
+  },
+  {
+    "repeated": true,
+    "identical_predictions_zero": true,
+    "perfect_prediction_known_delta": true
+  }
+]

@@ -1,0 +1,365 @@
+[
+  {
+    "check": "cv_01 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_01 metric recomputation",
+    "passed": true,
+    "max_error": 4.440892098500626e-16
+  },
+  {
+    "check": "cv_01/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_02 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_02 metric recomputation",
+    "passed": true,
+    "max_error": 4.440892098500626e-16
+  },
+  {
+    "check": "cv_02/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_03 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_03 metric recomputation",
+    "passed": true,
+    "max_error": 2.220446049250313e-16
+  },
+  {
+    "check": "cv_03/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_04 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_04 metric recomputation",
+    "passed": true,
+    "max_error": 2.220446049250313e-16
+  },
+  {
+    "check": "cv_04/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_05 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_05 metric recomputation",
+    "passed": true,
+    "max_error": 5.551115123125783e-16
+  },
+  {
+    "check": "cv_05/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_06 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_06 metric recomputation",
+    "passed": true,
+    "max_error": 3.3306690738754696e-16
+  },
+  {
+    "check": "cv_06/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_07 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_07 metric recomputation",
+    "passed": true,
+    "max_error": 3.3306690738754696e-16
+  },
+  {
+    "check": "cv_07/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_07/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_07/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_07/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_07/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_07/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_08 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_08 metric recomputation",
+    "passed": true,
+    "max_error": 2.220446049250313e-16
+  },
+  {
+    "check": "cv_08/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_08/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_08/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_08/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_08/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_08/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_09 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_09 metric recomputation",
+    "passed": true,
+    "max_error": 2.220446049250313e-16
+  },
+  {
+    "check": "cv_09/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_09/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_09/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_09/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_09/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_09/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_10 disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "cv_10 metric recomputation",
+    "passed": true,
+    "max_error": 2.220446049250313e-16
+  },
+  {
+    "check": "cv_10/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_10/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_10/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_10/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_10/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "cv_10/1060 locked files",
+    "passed": true
+  },
+  {
+    "check": "primary disjoint roles",
+    "passed": true
+  },
+  {
+    "check": "primary metric recomputation",
+    "passed": true,
+    "max_error": 2.220446049250313e-16
+  },
+  {
+    "check": "primary/1179 locked files",
+    "passed": true
+  },
+  {
+    "check": "primary/1054 locked files",
+    "passed": true
+  },
+  {
+    "check": "primary/1047 locked files",
+    "passed": true
+  },
+  {
+    "check": "primary/1003 locked files",
+    "passed": true
+  },
+  {
+    "check": "primary/1005 locked files",
+    "passed": true
+  },
+  {
+    "check": "primary/1060 locked files",
+    "passed": true
+  }
+]

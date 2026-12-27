@@ -1,0 +1,27 @@
+[
+  {
+    "check": "primal dual eta 0.0",
+    "max_error": 1.1102230246251565e-15,
+    "passed": true
+  },
+  {
+    "check": "primal dual eta 0.1",
+    "max_error": 8.326672684688674e-16,
+    "passed": true
+  },
+  {
+    "check": "primal dual eta 1.0",
+    "max_error": 1.1102230246251565e-15,
+    "passed": true
+  },
+  {
+    "check": "tissue nuisance normal equation",
+    "max_error": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "square root residualization",
+    "max_error": 1.0658141036401503e-14,
+    "passed": true
+  }
+]

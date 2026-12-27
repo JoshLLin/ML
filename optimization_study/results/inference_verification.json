@@ -1,0 +1,58 @@
+[
+  {
+    "job": "primary",
+    "method": "SmallMLP",
+    "seed": 42,
+    "max_absolute_error": 4.440892098500626e-16,
+    "passed": true
+  },
+  {
+    "job": "primary",
+    "method": "RidgeResidual",
+    "seed": 42,
+    "max_absolute_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "primary",
+    "method": "KernelBlend",
+    "seed": -1,
+    "max_absolute_error": 3.4416913763379853e-15,
+    "passed": true
+  },
+  {
+    "job": "primary",
+    "method": "SmallMLP ensemble",
+    "seed": -2,
+    "max_absolute_error": 4.440892098500626e-16,
+    "passed": true
+  },
+  {
+    "job": "cv_01",
+    "method": "SmallMLP",
+    "seed": 42,
+    "max_absolute_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "cv_01",
+    "method": "RidgeResidual",
+    "seed": 42,
+    "max_absolute_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "cv_01",
+    "method": "KernelBlend",
+    "seed": -1,
+    "max_absolute_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "cv_01",
+    "method": "SmallMLP ensemble",
+    "seed": -2,
+    "max_absolute_error": 8.881784197001252e-16,
+    "passed": true
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "job": "cv_01",
+    "method": "FS-Ridge",
+    "max_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "cv_01",
+    "method": "ElasticNet",
+    "max_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "cv_01",
+    "method": "TissueENet",
+    "max_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "cv_01",
+    "method": "DualRidge",
+    "max_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "cv_01",
+    "method": "StackedBlend",
+    "max_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "cv_01",
+    "method": "UniformBlend",
+    "max_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "primary",
+    "method": "FS-Ridge",
+    "max_error": 4.440892098500626e-16,
+    "passed": true
+  },
+  {
+    "job": "primary",
+    "method": "ElasticNet",
+    "max_error": 4.440892098500626e-16,
+    "passed": true
+  },
+  {
+    "job": "primary",
+    "method": "TissueENet",
+    "max_error": 4.440892098500626e-16,
+    "passed": true
+  },
+  {
+    "job": "primary",
+    "method": "DualRidge",
+    "max_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  {
+    "job": "primary",
+    "method": "StackedBlend",
+    "max_error": 4.440892098500626e-16,
+    "passed": true
+  },
+  {
+    "job": "primary",
+    "method": "UniformBlend",
+    "max_error": 2.220446049250313e-16,
+    "passed": true
+  }
+]

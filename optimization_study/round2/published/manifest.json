@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "path": "nested_predictions.csv.gz",
+      "rows": 8728,
+      "sha256": "5261230b82dec4ad5247b9758fb63e78b61d742b006de438ea0a0332a8586e72"
+    },
+    {
+      "path": "primary_predictions.csv.gz",
+      "rows": 1093,
+      "sha256": "3d235d7957a96940c2f854a55e0f46b16ced923a9ef0ba33e5db102ffcc04bad"
+    },
+    {
+      "path": "locked_configs.json",
+      "sha256": "6c07b17a9cae6e50b60db2658712b02bc9554a6a6527753e15047337202253ac",
+      "bytes": 124836
+    },
+    {
+      "path": "inner_search.csv.gz",
+      "sha256": "6eb02de5244256d26370623cc65f6fb10fba3f9faa14efd367305ea729625a03",
+      "bytes": 344050
+    },
+    {
+      "path": "splits.csv.gz",
+      "sha256": "beaaee7f8a3bda1a29098e58b14335d53e563143506d01efef2c0bd98fa35be3",
+      "bytes": 23260
+    }
+  ],
+  "notes": "Actual out-of-fold and historical-test predictions; no weights required to check summary metrics."
+}

@@ -1,0 +1,11 @@
+{
+  "final_neural_fits": 960,
+  "final_deterministic_fits": 168,
+  "tuning_neural_fits": 882,
+  "validation_evaluations": 3528,
+  "metric_rows": 1224,
+  "prediction_rows": 279392,
+  "residual_epoch_zero": 5,
+  "residual_final_fits": 420,
+  "all_neural_fits": 1842
+}

@@ -1,0 +1,10 @@
+{
+  "development_stable_candidates": [
+    "StackedBlend",
+    "UniformBlend"
+  ],
+  "primary_evaluated": true,
+  "verification_checks": 88,
+  "drugs_improved_vs_elasticnet": 6,
+  "primary_dual_adjusted_confirmed_candidates": []
+}

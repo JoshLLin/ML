@@ -1,0 +1,4710 @@
+{
+  "cv_01": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3711012386111815,
+            0.07197950391707154,
+            0.0,
+            0.556919257471747
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "12345061e7237dc0fe2d32e9cbe7526a205211a42d6ae5ca9ec921673028980c",
+        "weights_sha": "da24850567c0853fb0f5d0ef3eb936be3dd1aacbc4a304a4a68729144ed9870c",
+        "seconds": 42.25132904201746,
+        "train_ids_count": 603,
+        "train_ids_sha256": "c176c7f2548f098aa31b2c2aafa6c0b4bc48caaf6209dc2fa7ea2ac540511681",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "3568d145caa7caa0c3391f658791f1c856e03e55181fd389ac44fb4c2a1de9d7"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.433960759258142,
+            0.15440964461972906,
+            0.08017928076169403,
+            0.33145031536043496
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "04c0b70457cab7937eeb9e19af27a09963bffd8e3cdce7f90cc443609b41c450",
+        "weights_sha": "c311e2e70b4c39647ec9adcb432a90a4890f549ee70b99cc659e47997f170b42",
+        "seconds": 43.99407716700807,
+        "train_ids_count": 603,
+        "train_ids_sha256": "c176c7f2548f098aa31b2c2aafa6c0b4bc48caaf6209dc2fa7ea2ac540511681",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "3568d145caa7caa0c3391f658791f1c856e03e55181fd389ac44fb4c2a1de9d7"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4246239101571596,
+            0.30797955854372094,
+            0.0675183112198569,
+            0.1998782200792625
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "00c333dea4cb3dc28e5285fb99a8b847d3f4cb368438fc185ad68101a538483d",
+        "weights_sha": "86cb797f3b08cb3b910ef461212a83e64c6992888282a6011916a99731b95655",
+        "seconds": 35.401798707898706,
+        "train_ids_count": 603,
+        "train_ids_sha256": "c176c7f2548f098aa31b2c2aafa6c0b4bc48caaf6209dc2fa7ea2ac540511681",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "3568d145caa7caa0c3391f658791f1c856e03e55181fd389ac44fb4c2a1de9d7"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4744244884100135,
+            0.3683546782855376,
+            0.08990291230717198,
+            0.067317920997277
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "c64eb8e3bf601cec8b52f441ec5408773f990715fe26419b7e32618359216869",
+        "weights_sha": "7e4bdf62a25d478eae0a51b529992f5c4d453e146ac0e00202c9c51c4038dbce",
+        "seconds": 38.89904950000346,
+        "train_ids_count": 604,
+        "train_ids_sha256": "734dfcf3265e1698aa9629d0552b9a604b7d46e994399926b85b7b7798b067ed",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "3568d145caa7caa0c3391f658791f1c856e03e55181fd389ac44fb4c2a1de9d7"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.5329456617625428,
+            0.21434357606180682,
+            0.11128358386004927,
+            0.14142717831560112
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "fd887d223026d6bfe03bb182ee5ae322efd5c1a5f3081a4254a3fa15f01abf74",
+        "weights_sha": "532fde59291e57c2faee5e62309ae1befd2faa74ac09f411cd3c45cc2e6ec028",
+        "seconds": 31.422865957953036,
+        "train_ids_count": 468,
+        "train_ids_sha256": "99d5ff29c2081f8f28e7ad8ce683037f9fde5d200147a04e8d905bb65dad2fea",
+        "heldout_ids_count": 124,
+        "heldout_ids_sha256": "d909c1b0f43a580d9146fca8a08834f31862c1e00665faafb92835c07dc68e25"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 1.0,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.2,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.28877010588377844,
+            0.17692363573024156,
+            0.050939319067062165,
+            0.4833669393189179
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "0a532bc9700acbadf2e211bac50c0660fbb1dc74fcbc4fb7c04b6cefd80ae5e3",
+        "weights_sha": "43c8132906c150408b880f1e7aaf8129ebfa76a1c0ae1ddaf8530e99cc087b12",
+        "seconds": 27.32131354091689,
+        "train_ids_count": 604,
+        "train_ids_sha256": "734dfcf3265e1698aa9629d0552b9a604b7d46e994399926b85b7b7798b067ed",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "3568d145caa7caa0c3391f658791f1c856e03e55181fd389ac44fb4c2a1de9d7"
+      }
+    }
+  },
+  "cv_02": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.32612720604883855,
+            0.12982309090332764,
+            0.0,
+            0.5440497030478338
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "36a074972c5bf15dc3e70363a7dbaf1d3fce59c1aeb1f337cb9f3c5f33c8c93d",
+        "weights_sha": "96cc1707d36f2a356389a964f46f29b6d6402819303f3ac44d3b69a586feda80",
+        "seconds": 47.729119249852374,
+        "train_ids_count": 603,
+        "train_ids_sha256": "59c2cbf919797a628dcb7603618f79ee7544fea84f4767c1298ea71c1c19470c",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "61b89b8b767233c232aa7a8bb0ee6a2b657059face8f04299bb846b5681470c7"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.2753112984607964,
+            0.29497769347714287,
+            0.01399636821507777,
+            0.4157146398469831
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "27f82e7f4e08cbe588027d074af884fe1b75f1a9a19d765247ea059bf28c87fe",
+        "weights_sha": "ad36ffbee7ad32dc4b4e050bea64f9a8e4ff81e0aa6b869d2901e9ffdc3ab137",
+        "seconds": 43.48493012506515,
+        "train_ids_count": 603,
+        "train_ids_sha256": "59c2cbf919797a628dcb7603618f79ee7544fea84f4767c1298ea71c1c19470c",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "61b89b8b767233c232aa7a8bb0ee6a2b657059face8f04299bb846b5681470c7"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4109989839495278,
+            0.22955626463096407,
+            0.08470622882140158,
+            0.27473852259810666
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "e55582bb689f46e856f441b6bb753714896e855a2383c619fc8ccc03dada1494",
+        "weights_sha": "d1285df98fa48ef668897d09f9fe07aba9d1d6871a445e89ebcb4b04fd5fe997",
+        "seconds": 31.50611620908603,
+        "train_ids_count": 603,
+        "train_ids_sha256": "59c2cbf919797a628dcb7603618f79ee7544fea84f4767c1298ea71c1c19470c",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "61b89b8b767233c232aa7a8bb0ee6a2b657059face8f04299bb846b5681470c7"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.5169346326580418,
+            0.21882395824921996,
+            0.11585636816382502,
+            0.1483850409289131
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "adddc2ecfb125d0ccdaa8524c3be6152c41b1a42d920539f016d9929129ab10b",
+        "weights_sha": "bd1bd0a6ba76651c08a37ab9cdc00a82e23544af0785e88f46a68c407b0b2663",
+        "seconds": 34.244717499939725,
+        "train_ids_count": 604,
+        "train_ids_sha256": "eb789547788570b243b4f093765891c4e32437188481c3d12bde26482e5ae391",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "61b89b8b767233c232aa7a8bb0ee6a2b657059face8f04299bb846b5681470c7"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4298785290571005,
+            0.2317957378196393,
+            0.1224274917409028,
+            0.2158982413823575
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "2ac7083943d905a000b576037c6c805a4cf7aec63044a3dc51a28bfc13a3c98f",
+        "weights_sha": "eb5e05200ee62a090dd5899b5091016f9dfb58593a6fa40ba4f64b69a6764f31",
+        "seconds": 29.83026970899664,
+        "train_ids_count": 472,
+        "train_ids_sha256": "d676b0e29cbf445de0f8c0932b9f0b5433c373c509199d1701f5b80625e5b5f3",
+        "heldout_ids_count": 120,
+        "heldout_ids_sha256": "d6b8e894a17bc00cf80ed4601853090b5865aca8b2b7cf6d037240ce2b5dd21e"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3787800659216302,
+            0.0727956647327383,
+            0.14471515311421648,
+            0.40370911623141503
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "e27ff00a4f6219009eee117191ac3d0b724f8a164127a50ea7db35d0be71fdf1",
+        "weights_sha": "61b9063a49b53a1643492fdf45381e8c7723705c7d5bf0de1cc6834f9b15107f",
+        "seconds": 31.416349583072588,
+        "train_ids_count": 604,
+        "train_ids_sha256": "eb789547788570b243b4f093765891c4e32437188481c3d12bde26482e5ae391",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "61b89b8b767233c232aa7a8bb0ee6a2b657059face8f04299bb846b5681470c7"
+      }
+    }
+  },
+  "cv_03": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4244545488231631,
+            0.11433987012724232,
+            0.0,
+            0.46120558104959464
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "613f77629a6b81b9ab7cc18aa7c3f701e1c54296282c27eec84e37a2e5023704",
+        "weights_sha": "1057daa3758408ed71f84f9d61740a78c998632d5e538bf7089cdb1de48d2bc3",
+        "seconds": 59.59399279206991,
+        "train_ids_count": 603,
+        "train_ids_sha256": "d9a00d4c49baeda474e9222e4251d92660ecde560bf4e67454ed88ffb1893865",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "138f944b648be399ab3553bb7805804a0d210d05ac6ab02abc9bf883c80c3eda"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4148415773343455,
+            0.23432768977105684,
+            2.981555974335137e-19,
+            0.35083073289459765
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "575b3cf66e4e1d5fd18d0b517d3c47dd917ac089ea554507470675c3af0a6013",
+        "weights_sha": "170233cc88c3085b64d2acbe7e2e084dac8425effa6a33fa1b341b2003b38226",
+        "seconds": 45.441076166927814,
+        "train_ids_count": 603,
+        "train_ids_sha256": "d9a00d4c49baeda474e9222e4251d92660ecde560bf4e67454ed88ffb1893865",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "138f944b648be399ab3553bb7805804a0d210d05ac6ab02abc9bf883c80c3eda"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.3
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.502543047510682,
+            0.2309442771200457,
+            0.12251495630930655,
+            0.14399771905996564
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "6b338a9af293717226d6bec9b896a53951b660c66228f1bf62caeae63cbd6026",
+        "weights_sha": "45d3d0c4cd736c03e3ccafca1320540d6485f7f8541db805362ab927c7c15172",
+        "seconds": 26.683076415909454,
+        "train_ids_count": 603,
+        "train_ids_sha256": "d9a00d4c49baeda474e9222e4251d92660ecde560bf4e67454ed88ffb1893865",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "138f944b648be399ab3553bb7805804a0d210d05ac6ab02abc9bf883c80c3eda"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4941752444391277,
+            0.23898125303542392,
+            0.09900020316881761,
+            0.16784329935663084
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "f3deb2ee01a6c6519d81efef68e59613e407e774ad0123ec5808259ad81da5e0",
+        "weights_sha": "da431b9a6c254421002e071c15debb5149ef5f215dc3e6c047409dbe1349649e",
+        "seconds": 48.250322666950524,
+        "train_ids_count": 604,
+        "train_ids_sha256": "0a0ac277c5d122da58e010965e4c9911551ab162650a7623414205e76b54c4e4",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "138f944b648be399ab3553bb7805804a0d210d05ac6ab02abc9bf883c80c3eda"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4596979472392382,
+            0.24226475773003536,
+            0.13875024161295807,
+            0.1592870534177684
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "b5d000119d1e2f94f92ca2ac2ae140f94a9a0113f28da5e33e83a02956bada09",
+        "weights_sha": "0506d1185ea94335012edc9cf8ac5cbfabcdf7a8f869524a58f33df66d9a60a9",
+        "seconds": 27.575726707931608,
+        "train_ids_count": 481,
+        "train_ids_sha256": "d02dcae8a5d2937d57ecb7db5e8a57f5cf9c89b3885068b192d3b52bc742d425",
+        "heldout_ids_count": 111,
+        "heldout_ids_sha256": "5b5d4c1aec427764bf5350de41b3ad1814a3449960ef8b6d71742b1ae9c0ed3a"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 1.0,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 1.0,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3283149246601186,
+            0.14621096370162442,
+            0.12206704965463917,
+            0.40340706198361775
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "bc4adbd90fd35ecf680c0ab4cdffb5ccb7976d5c14aa3535106d4e7fd4472fd5",
+        "weights_sha": "84c837462bb2dd8a648eea591cc5dc79459e7d72334ddcc736c4acf48ed08b3b",
+        "seconds": 26.447773416992277,
+        "train_ids_count": 604,
+        "train_ids_sha256": "0a0ac277c5d122da58e010965e4c9911551ab162650a7623414205e76b54c4e4",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "138f944b648be399ab3553bb7805804a0d210d05ac6ab02abc9bf883c80c3eda"
+      }
+    }
+  },
+  "cv_04": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.44897736055283316,
+            0.12196540560101084,
+            0.030571035028137183,
+            0.39848619881801883
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "1fbe3fd34b187de6d5513a3cf66e8cbf72968e690673ac46395a31a2c32e57a0",
+        "weights_sha": "bf6dd746e22e811459440eacc26a02998426415ff02604d488b2a70770ce0aa0",
+        "seconds": 47.068545083049685,
+        "train_ids_count": 603,
+        "train_ids_sha256": "7ac3d352bb4442a8f0662d64e28b2d611768ef1bb61a395ca0caadfe8aafc9c4",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "886c6fca5fb18f381e51d018972083c0277ab63aba9706361587572477ad2efd"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.3
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.36016634948598547,
+            0.15419478204565573,
+            0.11734272989632741,
+            0.3682961385720314
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "ff734436658b57145b27825c1ede84f31cd2a53944a91654f8a17497658c153f",
+        "weights_sha": "3deb2d54333724e732b6c989680ef2c6fa939b340a9003a3e7a0b3b8a019fb0d",
+        "seconds": 46.656767084030434,
+        "train_ids_count": 603,
+        "train_ids_sha256": "7ac3d352bb4442a8f0662d64e28b2d611768ef1bb61a395ca0caadfe8aafc9c4",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "886c6fca5fb18f381e51d018972083c0277ab63aba9706361587572477ad2efd"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.3
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4215230193175884,
+            0.17488838554533695,
+            0.14664771371876315,
+            0.2569408814183115
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "f4c5503f6f2d832419ce4f4b67d9fa49bb281a4c4fa6dba070ccb31e3b8e1968",
+        "weights_sha": "f05810c332ac1fa788976f4f52868b0df0c6ad021f39dfa479ea98b6e13fefd5",
+        "seconds": 29.426962707890198,
+        "train_ids_count": 603,
+        "train_ids_sha256": "7ac3d352bb4442a8f0662d64e28b2d611768ef1bb61a395ca0caadfe8aafc9c4",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "886c6fca5fb18f381e51d018972083c0277ab63aba9706361587572477ad2efd"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.44134787978013545,
+            0.30093609359109585,
+            0.14309454857104362,
+            0.11462147805772521
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "de5c929ce202796a23453bbaa69da9e1ca5b18f257e8316ec89831923e08ebaa",
+        "weights_sha": "314c5f8a1f50004fc5daea09b8863bb7939565739f8359be6ad2ecdb4b4b5243",
+        "seconds": 44.45432133390568,
+        "train_ids_count": 604,
+        "train_ids_sha256": "b8da32da0eb5460963a1b1db74c9d1180a774116c140f55128f96d7406014c62",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "886c6fca5fb18f381e51d018972083c0277ab63aba9706361587572477ad2efd"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.3
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.5073908737475635,
+            0.28733163566420766,
+            0.0997671020964164,
+            0.10551038849181225
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "df339511b1a7ed13ed3f6eda41a498b5b4dab4c76fae6d4c8189998f91a3f0c8",
+        "weights_sha": "6c6f3bcde67db25520502f4930e2887e5f8526a21624aa08328b572c889ce03b",
+        "seconds": 36.050200207857415,
+        "train_ids_count": 477,
+        "train_ids_sha256": "040cf8cbb56723b1375e7c5eb8f499ccef13ebc150325049e4b45458924e49f4",
+        "heldout_ids_count": 115,
+        "heldout_ids_sha256": "d333258d49e8c3f1e59a78c79eee472acb6a1bbf1e13db9237f92d130880a10f"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 1.0,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 1.0,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.38234567723490015,
+            0.07912978963544644,
+            0.12647682349569608,
+            0.4120477096339573
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "79fb312479a50ff1ca9a8b3a50763184fa423d1cc17051b5968128d215597a8a",
+        "weights_sha": "018406e0536498f5f0bbbe13c64ca83ddade373a2f6d4cde6d34667db319e44b",
+        "seconds": 26.18829287495464,
+        "train_ids_count": 604,
+        "train_ids_sha256": "b8da32da0eb5460963a1b1db74c9d1180a774116c140f55128f96d7406014c62",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "886c6fca5fb18f381e51d018972083c0277ab63aba9706361587572477ad2efd"
+      }
+    }
+  },
+  "cv_05": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.2996302040568023,
+            0.3045850225936584,
+            0.0,
+            0.39578477334953927
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "43f9c7302721665777442ec47797b479d13af6a9f9424bcc2cd96887b20915a1",
+        "weights_sha": "52296a058c0cb48e3b0f8e1122953b679867e3e12c9405506e39500c290af71c",
+        "seconds": 42.680353165837005,
+        "train_ids_count": 604,
+        "train_ids_sha256": "121095acf93f19b42b88b99f912929a650a8977ab8ce5dde685ee0764aedab75",
+        "heldout_ids_count": 150,
+        "heldout_ids_sha256": "48ea7fbcf3c78ef0519c52367742a30f51c56e88cbf663ffb0bf1c2a0132c0d2"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 1.0,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 1.0,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3374687036830699,
+            0.18243699008779748,
+            0.10024946212136326,
+            0.3798448441077693
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "4362b1d8d9154bd5519e6be897e0bb4c959cf8f017d6c2e6f0ca3fe03d57f17c",
+        "weights_sha": "4861c8792fa5bd5db8607c780485a34076e48f9da975139c58738f1b2b09bdb7",
+        "seconds": 45.96010575001128,
+        "train_ids_count": 604,
+        "train_ids_sha256": "121095acf93f19b42b88b99f912929a650a8977ab8ce5dde685ee0764aedab75",
+        "heldout_ids_count": 150,
+        "heldout_ids_sha256": "48ea7fbcf3c78ef0519c52367742a30f51c56e88cbf663ffb0bf1c2a0132c0d2"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.3
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3530061595162245,
+            0.24291851705819448,
+            0.1069142395651279,
+            0.2971610838604532
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "ec272f62abac05b6767ba93fcc6853f7f05c9210f569e5d7bb6e87ebc1ccf84d",
+        "weights_sha": "ff8264231a8ee9b321fb49c7cfeb8bc12d42d5b76940f75afad8e5fa8d9b362f",
+        "seconds": 49.54805999994278,
+        "train_ids_count": 604,
+        "train_ids_sha256": "121095acf93f19b42b88b99f912929a650a8977ab8ce5dde685ee0764aedab75",
+        "heldout_ids_count": 150,
+        "heldout_ids_sha256": "48ea7fbcf3c78ef0519c52367742a30f51c56e88cbf663ffb0bf1c2a0132c0d2"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.48250063263574733,
+            0.40368675338800214,
+            0.11381261397625053,
+            1.5822579590613393e-18
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "449b37a74dc9a7ec76a31c3a4e4b43b7b7123cbe1fb5466b3c378da5fe6ba8ec",
+        "weights_sha": "0b796da5d4141de8f4ddd3662a83973c83697e6b892897e58a1d82b4678cdb74",
+        "seconds": 51.86441954202019,
+        "train_ids_count": 604,
+        "train_ids_sha256": "121095acf93f19b42b88b99f912929a650a8977ab8ce5dde685ee0764aedab75",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "a85cb15fdd56d899a18eabdf967d3eeb5f074df578e9855dcac02bea442a772f"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.49897831556500416,
+            0.3045105044468803,
+            0.035344705896644464,
+            0.1611664740914711
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "82c3d9f25c3457f1f3a3b490793979248ca739ca9e7ac894f058edf84277fd8b",
+        "weights_sha": "fe85afcc9a862edc6b710d06aa3576c711a7ff112019aac829127830bd0bf463",
+        "seconds": 40.1037361251656,
+        "train_ids_count": 470,
+        "train_ids_sha256": "c92b0bb31ac362a3846541ef4ea8e894cf4d9414806fe4946abbc8ae1a9bab79",
+        "heldout_ids_count": 122,
+        "heldout_ids_sha256": "01efa3e214f755a11c0ccd84c96a6ef99863fe866e2001b7533938a4a5c67dc6"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 1.0,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 1.0,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.41546376403894264,
+            0.2409263775968321,
+            0.034083542369815284,
+            0.30952631599441005
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "7686a367888458465c4c1387f614415a4dfffb30b058b64ab670974836880d8a",
+        "weights_sha": "d0ad21a79e965e3c3f0306b21da5833143ab7d4f7515674ba085ecca7e27fcc3",
+        "seconds": 23.908748833928257,
+        "train_ids_count": 604,
+        "train_ids_sha256": "121095acf93f19b42b88b99f912929a650a8977ab8ce5dde685ee0764aedab75",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "a85cb15fdd56d899a18eabdf967d3eeb5f074df578e9855dcac02bea442a772f"
+      }
+    }
+  },
+  "cv_06": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.2,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3594098751145174,
+            0.21094361645525544,
+            0.0,
+            0.4296465084302271
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "fb44385293dc8ce90b18e47643caf3e68a84d2508743456d2525afed5783fcfa",
+        "weights_sha": "34f7f0b2afac0f41605b8f66a755c911271a5131d58e3ffd661c0919aabf3fc7",
+        "seconds": 46.16055337502621,
+        "train_ids_count": 603,
+        "train_ids_sha256": "939dba5589a3cddc4479b3d0cbd937798b6ca7b4a4cf28cd646bc26b1b5aa501",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "a73a440ede9115be3617c9fb9087e12bf137bdf5653c1d5d28a4432d21129bc0"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.41604474745178543,
+            0.25670451546049183,
+            7.250602028496811e-19,
+            0.32725073708772273
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "1b7131734e95dd948806652d6757f844689aa227eb8e797c206dba3e3d40e464",
+        "weights_sha": "9d2a7bb2d2dc6c3273670c3c1af9683b9b7fb1b34b39782553c3d464ccc13d23",
+        "seconds": 49.49121537501924,
+        "train_ids_count": 603,
+        "train_ids_sha256": "939dba5589a3cddc4479b3d0cbd937798b6ca7b4a4cf28cd646bc26b1b5aa501",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "a73a440ede9115be3617c9fb9087e12bf137bdf5653c1d5d28a4432d21129bc0"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4337736852544424,
+            0.3089536131779813,
+            0.16055196008897082,
+            0.09672074147860539
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "5a5df47c56e2602836d2a5823647ea9cd1d47a44ebd4aab913c5a12a31b26ebd",
+        "weights_sha": "c6ecea813eb93b4da4cc9efd0c5dab58c936801b7a3acd751ad4201e73bb2f94",
+        "seconds": 34.70167729095556,
+        "train_ids_count": 603,
+        "train_ids_sha256": "939dba5589a3cddc4479b3d0cbd937798b6ca7b4a4cf28cd646bc26b1b5aa501",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "a73a440ede9115be3617c9fb9087e12bf137bdf5653c1d5d28a4432d21129bc0"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.49815683865628774,
+            0.3139861548073616,
+            0.11507847874871589,
+            0.07277852778763465
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "d9ee1252611005b234ee0d23ec03b54aa01aaaff3f4640f59d3ea5fa82d9e98d",
+        "weights_sha": "f0935270c6da624636c13a92a41444b0b049102c4827d26568d65cc8acf4e1ca",
+        "seconds": 41.05742387496866,
+        "train_ids_count": 604,
+        "train_ids_sha256": "3662f44ad27edeffee602cf9e90e21edece1e78d25be86ecc266e64013571e0a",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "a73a440ede9115be3617c9fb9087e12bf137bdf5653c1d5d28a4432d21129bc0"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.47861141570441584,
+            0.3250397066919434,
+            0.08197251713331992,
+            0.11437636047032097
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "a887df1f99d5cfb03434d0dfb00055d03b31e68c6503110468460301be92fed7",
+        "weights_sha": "9eb6cc7df7ba9451b543bec96d34721d4ac787433cd69018e3cdf8cc68df85e7",
+        "seconds": 24.148046625079587,
+        "train_ids_count": 470,
+        "train_ids_sha256": "9c6ac1efd3a99b80f378f1a383e4aceee2eb3a8e27dfae497185e1783c6af027",
+        "heldout_ids_count": 122,
+        "heldout_ids_sha256": "1b7dd429b20c5f8ddf35b4157d3129ec8483da9b9dab963688c1231a2a32a4ae"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 1.0,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f200",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.32590250043883146,
+            0.18790467833492833,
+            0.05483258601634442,
+            0.4313602352098958
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "66f0c418cc8370e39dd555f8cd5ddf6a39725c76e9b4fc80c3741ff43631fdbe",
+        "weights_sha": "41c5204e386285bcf933712f07f860376ac24d417505083002b6c297316d31a7",
+        "seconds": 25.143303958000615,
+        "train_ids_count": 604,
+        "train_ids_sha256": "3662f44ad27edeffee602cf9e90e21edece1e78d25be86ecc266e64013571e0a",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "a73a440ede9115be3617c9fb9087e12bf137bdf5653c1d5d28a4432d21129bc0"
+      }
+    }
+  },
+  "cv_07": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.30008677246190646,
+            0.18500640140968488,
+            3.6253010142484055e-19,
+            0.5149068261284088
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "97d7383cae6f8e9612b6c850635361b1238324689c61ff88c3e479c5be747a15",
+        "weights_sha": "594cda0f01a372190efc26461790a132c0fc111197c59d3b8b8c8e882437f5e4",
+        "seconds": 56.80278024985455,
+        "train_ids_count": 603,
+        "train_ids_sha256": "4dae1d6fccc9faae3a42c5006bdb3315548dfc683b59c09792eb2d2daef1564a",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "fc1ee291979ba894ee2664f908cc959a5c432380671b6b17f59c059ca533b79a"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.370662593685644,
+            0.2782685950215331,
+            0.11099132774779222,
+            0.2400774835450307
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "5ab55123cf6faa7fd3ff27fe0e8e6e8fa37d99b94affda952988780d9f9b9f93",
+        "weights_sha": "f9c57db0997a406bed7b6f69674cc07688be9d94cf291336cfcb10afd97f459c",
+        "seconds": 42.07085937517695,
+        "train_ids_count": 603,
+        "train_ids_sha256": "4dae1d6fccc9faae3a42c5006bdb3315548dfc683b59c09792eb2d2daef1564a",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "fc1ee291979ba894ee2664f908cc959a5c432380671b6b17f59c059ca533b79a"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4093835472251261,
+            0.24962527196998915,
+            0.058324286923034846,
+            0.28266689388185
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "2b2148a5019613d5b68f744e716d56450b3b7e8dd17c3760f7d2aa541acdae9d",
+        "weights_sha": "fed78e8add66c0bbd7217f8754ec97ba18b8db8c6621bd6105a2b04d9090de99",
+        "seconds": 28.495185500010848,
+        "train_ids_count": 603,
+        "train_ids_sha256": "4dae1d6fccc9faae3a42c5006bdb3315548dfc683b59c09792eb2d2daef1564a",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "fc1ee291979ba894ee2664f908cc959a5c432380671b6b17f59c059ca533b79a"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.03,
+          "family": "SparseENet",
+          "profile": "f200",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.40045685047997326,
+            0.3724535289621092,
+            0.007064509377775423,
+            0.22002511118014217
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "f5b835da655081912dc3e1118edf5c7750eabf1bae2cdd8cf0a5a803109886e2",
+        "weights_sha": "28d129c17c933a1e56a5966826a0c07d8436fbfa2ab0740fbce62e37cc4e7f07",
+        "seconds": 44.31867941701785,
+        "train_ids_count": 604,
+        "train_ids_sha256": "4c225aa45e5a89caa7e65243107c1f4d0368163c2158e9d9f210f724e48b8840",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "fc1ee291979ba894ee2664f908cc959a5c432380671b6b17f59c059ca533b79a"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.5225283821991935,
+            0.21271641098901994,
+            0.12723054568664666,
+            0.13752466112513992
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "813f5a3aa1b6ab4bc3abff59c37530eeee2bc6cf677ecd34257cacf31b7d43c6",
+        "weights_sha": "0098ae1e9437bc58199065d48eefd238bb454d10021f4d4d87366acc498305d0",
+        "seconds": 30.706935541937128,
+        "train_ids_count": 475,
+        "train_ids_sha256": "a073018f6ef7d8c7c7c88792a4a13021005d38e9e6f655dbd7dde80d74dbd6bf",
+        "heldout_ids_count": 117,
+        "heldout_ids_sha256": "89fa1c6cb3a6da0ce8749b6f637cb815972ec5893f5254ab8bd591b091c67a29"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 1.0,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 1.0,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4275768948706081,
+            0.11892876552270573,
+            0.05583959031320821,
+            0.397654749293478
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "6f73cee314924d9d7ab97703b29b4337add679257ed18cd732e4f6f1ce364464",
+        "weights_sha": "b1f022d3d8ab05769d3d9b810ec228322859785ffd82405ddbebfc2ac9e61182",
+        "seconds": 24.17940287478268,
+        "train_ids_count": 604,
+        "train_ids_sha256": "4c225aa45e5a89caa7e65243107c1f4d0368163c2158e9d9f210f724e48b8840",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "fc1ee291979ba894ee2664f908cc959a5c432380671b6b17f59c059ca533b79a"
+      }
+    }
+  },
+  "cv_08": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3159833395013838,
+            0.2406558717121704,
+            0.0,
+            0.4433607887864459
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "14fe808308563dab5fb04c92b033a78c35ab0b94def3decf3ad0e3ce40a2ed8f",
+        "weights_sha": "27010363d76e89cdf35aa9168914c58426b8481eea7841eb7b98f55b2861e5d2",
+        "seconds": 58.105860540876165,
+        "train_ids_count": 603,
+        "train_ids_sha256": "f3b83811df7aa8a8b94a0b313010f86acfab95617af53dc519bb03dd3af63d57",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "14ab067e74b24f407e5b99c4036a8ceace80f931090c26edee334561779b12d4"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3573736912316818,
+            0.2554531129059201,
+            0.03827782343482492,
+            0.34889537242757324
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "7c8c658bfc0f411701692aa450cda758bcd236aac560320a3a0827025b69e651",
+        "weights_sha": "63f1f1052387e9b975d17a73c4364c279a63fe6c695eab2bc22215a187a47497",
+        "seconds": 47.52589541696943,
+        "train_ids_count": 603,
+        "train_ids_sha256": "f3b83811df7aa8a8b94a0b313010f86acfab95617af53dc519bb03dd3af63d57",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "14ab067e74b24f407e5b99c4036a8ceace80f931090c26edee334561779b12d4"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.43068434978727754,
+            0.32096819661848686,
+            0.10887162749204099,
+            0.13947582610219464
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "ceb0e511261287e671bcc486d6bc56944aef9614c27fa58597a3e1183f9a3750",
+        "weights_sha": "2a450f00802edbb41829e6e187fe25140a3c7d18d9c6e19539e13d6981ee4d52",
+        "seconds": 32.023069999879226,
+        "train_ids_count": 603,
+        "train_ids_sha256": "f3b83811df7aa8a8b94a0b313010f86acfab95617af53dc519bb03dd3af63d57",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "14ab067e74b24f407e5b99c4036a8ceace80f931090c26edee334561779b12d4"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.2,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.52382848490645,
+            0.3406135372701558,
+            0.09792487848976666,
+            0.03763309933362762
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "cdf0187ba4042d4e796f6e59043964fb74ccb51ac452ad4bf1bf7d12b82cf621",
+        "weights_sha": "d9b7935ef405eaa6144bab735a5f117a2ebb4e3641768e20e0085c40b15fe3af",
+        "seconds": 51.306609959108755,
+        "train_ids_count": 604,
+        "train_ids_sha256": "52f892ea30da728c0a4459b754d84b8cef5dc70f022e5351f35dbcc86eedcd0e",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "14ab067e74b24f407e5b99c4036a8ceace80f931090c26edee334561779b12d4"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.413216299382092,
+            0.2457324449632349,
+            0.23578108511024146,
+            0.10527017054443175
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "3f0a417adb21ab6a8ef9273283f6a740691da6300f882fbe5c63dc3c3ca0eda5",
+        "weights_sha": "47db5db4ab39a982ca3df33a0964e290c3cf250042bcc5ac0edc9909da632c98",
+        "seconds": 36.86983233410865,
+        "train_ids_count": 470,
+        "train_ids_sha256": "738898a48bb9e6b7b32407936d9f65ab5139924306dd52630e645ed9b96615e8",
+        "heldout_ids_count": 122,
+        "heldout_ids_sha256": "7f8c47798d09bb545fd8b8640fc0ff50f80285bd2e46465a609c4868ccb5df79"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3487967455859489,
+            0.09114589585680187,
+            0.1356550092776049,
+            0.4244023492796444
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "660744cd67c1d1cd8062dd4cd9d5a16e6625dc174bfe4c7ae03c37347433b9cc",
+        "weights_sha": "f9b479b68eca0540b5b3d1ee72f39f09325f3dc5c76d8dbc298fca4ee64e1b61",
+        "seconds": 27.132951125036925,
+        "train_ids_count": 604,
+        "train_ids_sha256": "52f892ea30da728c0a4459b754d84b8cef5dc70f022e5351f35dbcc86eedcd0e",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "14ab067e74b24f407e5b99c4036a8ceace80f931090c26edee334561779b12d4"
+      }
+    }
+  },
+  "cv_09": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4100989345451341,
+            0.10684998904040637,
+            8.470329472543003e-21,
+            0.4830510764144596
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "3fe51d578269f48f7b2091bc0059d0d7a1f4f5efe5fb9bda7e19b8a81d04f199",
+        "weights_sha": "44096ea09b1164e326003fbba3094413a6d6a1d9ca14aa980495d5ef3a3ff069",
+        "seconds": 47.85619558300823,
+        "train_ids_count": 603,
+        "train_ids_sha256": "f181220539dbd911972927cb3c72b6f444adc7cc6bc7e709caa9388983d605aa",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "472fe9ed2ccf0880f809e32a6d98a6c13c8c0e7f87f93877393314b9eebbfb17"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 1.0,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4161816233960727,
+            0.17267255983766897,
+            0.0,
+            0.41114581676625833
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "0f34945d802d2808f46d404b9921308d2e85c6652cf4b32a941f8c237d2093d0",
+        "weights_sha": "ed38704c7a8dc1d08451b3c1ba1c8c0ae759cf3992f9945e098d9f9f0277af89",
+        "seconds": 64.80656908405945,
+        "train_ids_count": 603,
+        "train_ids_sha256": "f181220539dbd911972927cb3c72b6f444adc7cc6bc7e709caa9388983d605aa",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "472fe9ed2ccf0880f809e32a6d98a6c13c8c0e7f87f93877393314b9eebbfb17"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.3
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4116884088363028,
+            0.4281073610784441,
+            0.046334959228674456,
+            0.11386927085657855
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "52b564f35d33578cc3be2009c0d9f6c8b749696dbabd3ad1224a816efffe2356",
+        "weights_sha": "8df854a3d11f5548e93e2a0a09ed04144a1deadc55a847c8f371c112e860d608",
+        "seconds": 28.263514542020857,
+        "train_ids_count": 603,
+        "train_ids_sha256": "f181220539dbd911972927cb3c72b6f444adc7cc6bc7e709caa9388983d605aa",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "472fe9ed2ccf0880f809e32a6d98a6c13c8c0e7f87f93877393314b9eebbfb17"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.5150223094282269,
+            0.24732051548496667,
+            0.1431038305288332,
+            0.09455334455797332
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "b700bff72126555ffd3d4a2d81198d52ab101a218163dc6ebd04b9a9a331e31a",
+        "weights_sha": "c93df25935446358f20da707487d618f5548bc1c959102fddf05312b1a86441d",
+        "seconds": 47.85981004219502,
+        "train_ids_count": 604,
+        "train_ids_sha256": "1b96b438ddf971c05e830f65afa4447ecb873f2fad351886be26bf8c4e97b651",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "472fe9ed2ccf0880f809e32a6d98a6c13c8c0e7f87f93877393314b9eebbfb17"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.5283210560211542,
+            0.21722604794411285,
+            0.0,
+            0.2544528960347329
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "3bcbae8c2e211397fd3067a171f023c334e9636c4aa599878922070afb998362",
+        "weights_sha": "829a23a6c5499a86f90bab83bf8e43736dbcbe73528c8fcdf8e0d00323e08fcd",
+        "seconds": 25.254199666902423,
+        "train_ids_count": 473,
+        "train_ids_sha256": "6dd85722e5a5b9e7db88e890414edf2e6a1955796f6a1029cf4052b56b51962f",
+        "heldout_ids_count": 119,
+        "heldout_ids_sha256": "d403f605721516fcf5813c0ccc78037e3069b2f75d80fcea0ac1fc7720b19c8f"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 1.0,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 1.0,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3419156075785956,
+            0.06088832177520992,
+            0.14111524427277927,
+            0.45608082637341535
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "dff405125d940794978f19c7f97aa25f558274d5c65976e38ead77c451b8af4b",
+        "weights_sha": "04da6e69853745c775fd58be5f86e3438532cd71b15bf3e120e49ba922c4d372",
+        "seconds": 22.872188583016396,
+        "train_ids_count": 604,
+        "train_ids_sha256": "1b96b438ddf971c05e830f65afa4447ecb873f2fad351886be26bf8c4e97b651",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "472fe9ed2ccf0880f809e32a6d98a6c13c8c0e7f87f93877393314b9eebbfb17"
+      }
+    }
+  },
+  "cv_10": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.2,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.23503583895701366,
+            0.2031169516352458,
+            0.0,
+            0.5618472094077406
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "92c422f29ab01a3fc41aec64fa8cb9587ab5fff0d34090a221dbcc568bdb0dcf",
+        "weights_sha": "428ebc4129d1d3f756269705d5823d00b6ea51eed9813fd91e10aa3ddd710480",
+        "seconds": 39.97470441716723,
+        "train_ids_count": 604,
+        "train_ids_sha256": "9a3453d8950e0ac21a4e179f5d03e55ad8a21137e36bf9b626e9c72a26ab060b",
+        "heldout_ids_count": 150,
+        "heldout_ids_sha256": "cfcc9168f25fd7c024d8a56f4a974b5a9ac7e37c11efc9f47b9cef9001428a6b"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4187916336750335,
+            0.2213540809474091,
+            0.0,
+            0.3598542853775574
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "79bb184127ada6b3729bbe9fe30de634bc8a88aa0bb610ba0dbda45df1434679",
+        "weights_sha": "d00119029faf16ce9d0ab9de36a09f488c0b1dfea161bf0e4e584ed743ffa9f2",
+        "seconds": 51.37176500004716,
+        "train_ids_count": 604,
+        "train_ids_sha256": "9a3453d8950e0ac21a4e179f5d03e55ad8a21137e36bf9b626e9c72a26ab060b",
+        "heldout_ids_count": 150,
+        "heldout_ids_sha256": "cfcc9168f25fd7c024d8a56f4a974b5a9ac7e37c11efc9f47b9cef9001428a6b"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4388409936133214,
+            0.27793127974373744,
+            0.06784461173545106,
+            0.21538311490749024
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "42a461e07fa59f70dc181eb0be08b85ab35ce4a0eb2bbbdd08fa804daa8d7386",
+        "weights_sha": "ec3ae381ba30590da5e9544333eaa3aed7fe2ee8b681422011ca14bb2f3012eb",
+        "seconds": 34.71253383392468,
+        "train_ids_count": 604,
+        "train_ids_sha256": "9a3453d8950e0ac21a4e179f5d03e55ad8a21137e36bf9b626e9c72a26ab060b",
+        "heldout_ids_count": 150,
+        "heldout_ids_sha256": "cfcc9168f25fd7c024d8a56f4a974b5a9ac7e37c11efc9f47b9cef9001428a6b"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.3
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.5627961343629133,
+            0.2268948053766116,
+            0.11335325383484501,
+            0.0969558064256301
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "f0627c462b162554c209307562aa8becaeae6867d94fceae1bcfc51ec361ec32",
+        "weights_sha": "8e8329a389756011fae1e407001dba3a7f7006381fd9e2c69e61842221a2c485",
+        "seconds": 35.44797145901248,
+        "train_ids_count": 604,
+        "train_ids_sha256": "9a3453d8950e0ac21a4e179f5d03e55ad8a21137e36bf9b626e9c72a26ab060b",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "837582bf48cbbd6cdff1e694ba47b2f765045bf756b015f66d0069a22e3d4979"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.5333460619673185,
+            0.2360604361192902,
+            0.1093165901359032,
+            0.12127691177748795
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "991b7d15d2974604eb8f6f045457a1fbb8dd169815e74bc0e7368525ba9b1bdb",
+        "weights_sha": "60d43e57c6d9e85c8dd8513dd9c1ae3bc4fccc65ef751fbf37a87cd4bd090be9",
+        "seconds": 30.838658374967054,
+        "train_ids_count": 480,
+        "train_ids_sha256": "5685ec28900b4742b800b3c1c84e5e7c8ef1fa8ee1a992bffdb9fe12e85da92e",
+        "heldout_ids_count": 112,
+        "heldout_ids_sha256": "5b04a9744bb94256cce0d5a11a2915c23964ead86acf00170cec36c9a0ff9d18"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.2,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3862116094676398,
+            0.09702482646652902,
+            0.1363231734732486,
+            0.38044039059258256
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "4ebbd5e71f600266714195cdd8c446d650e23a862516db8a3ed6dbfa7182e9e0",
+        "weights_sha": "6a25d510a8c7241a8d1bfe8b2718afa8f0a0ceb68a39e03cf8a0b5635247009b",
+        "seconds": 22.828626458067447,
+        "train_ids_count": 604,
+        "train_ids_sha256": "9a3453d8950e0ac21a4e179f5d03e55ad8a21137e36bf9b626e9c72a26ab060b",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "837582bf48cbbd6cdff1e694ba47b2f765045bf756b015f66d0069a22e3d4979"
+      }
+    }
+  },
+  "primary": {
+    "1179": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.2,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.2,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4340388635187328,
+            0.11629965108030918,
+            0.016705010566877048,
+            0.432956474834081
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "121132a90dbfe27efcdb9ae29f693fc7cf5995b98ecee7fbaec69f96c030feb0",
+        "weights_sha": "d25168deaf02e86759c870b17e0cf6ef0d69a5e3226c38115c022b776995bbe5",
+        "seconds": 91.3424725830555,
+        "train_ids_count": 754,
+        "train_ids_sha256": "99ce19b0537b6a8636560b04e0fec5c6dd7d669ea69a4c85634078091f7b4365",
+        "heldout_ids_count": 188,
+        "heldout_ids_sha256": "048d596367c402bc0fcd29bcbcf410a92200bed8521003e9c1d1bc72683e2293"
+      }
+    },
+    "1054": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.5,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 0.5,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3419248775986519,
+            0.23142833872313676,
+            0.09530512766983162,
+            0.3313416560083798
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "b5eaa05ea0888bd295840d4968db319d87ba1af6b64135a7837e18d839552a2d",
+        "weights_sha": "3eb25497f3adb7512e5a664af185aaa4a05c258cb75f569a6dae1dda3b915db3",
+        "seconds": 96.41575816692784,
+        "train_ids_count": 754,
+        "train_ids_sha256": "99ce19b0537b6a8636560b04e0fec5c6dd7d669ea69a4c85634078091f7b4365",
+        "heldout_ids_count": 189,
+        "heldout_ids_sha256": "97d81328674e2fef7064e11c3ec9b19131b6a7d850dab2713734e5ac339fd523"
+      }
+    },
+    "1047": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.5,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.2,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.3
+        },
+        "DualRidge": {
+          "alpha": 0.1,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3557582877773388,
+            0.25703607084195124,
+            0.12869952306592128,
+            0.2585061183147888
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "8a828286c088406758fcd4f6cc90fcf33876884cffdc8238453f63b1cce9f964",
+        "weights_sha": "434b7b3139cdeb54af74aef8e441502e2ac132c320a8310cc7b042053d6f0cbf",
+        "seconds": 63.2029187080916,
+        "train_ids_count": 754,
+        "train_ids_sha256": "99ce19b0537b6a8636560b04e0fec5c6dd7d669ea69a4c85634078091f7b4365",
+        "heldout_ids_count": 189,
+        "heldout_ids_sha256": "97d81328674e2fef7064e11c3ec9b19131b6a7d850dab2713734e5ac339fd523"
+      }
+    },
+    "1003": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.9
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.45773288529315154,
+            0.3105110140041946,
+            0.10103213740448944,
+            0.1307239632981644
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "1ba2968a67657f5ffc587a55453354139a721bcd017c62496c2e8a0a81b35552",
+        "weights_sha": "1bf55cb13250998ee975b7b8fcc4c2d81f88866c415c27fabb90108c9d9542d5",
+        "seconds": 75.19628608389758,
+        "train_ids_count": 755,
+        "train_ids_sha256": "6fbdf1e5932dd6027063c6b0876d3366344546a3d80a509a149d9d08c1d2901a",
+        "heldout_ids_count": 188,
+        "heldout_ids_sha256": "048d596367c402bc0fcd29bcbcf410a92200bed8521003e9c1d1bc72683e2293"
+      }
+    },
+    "1005": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 0.1,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.5
+        },
+        "SparseENet": {
+          "alpha": 0.1,
+          "family": "SparseENet",
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "TissueENet": {
+          "alpha": 0.1,
+          "family": "TissueENet",
+          "lam": 50.0,
+          "profile": "f1000",
+          "ratio": 0.5
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.0,
+          "family": "DualRidge",
+          "profile": "f3000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.4585427820033648,
+            0.24493527610090463,
+            0.11823285986759227,
+            0.17828908202813837
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "c2a3e7ab61d2b19d71ced50fedb88fd944d07b52407341bf380ce72c9f795679",
+        "weights_sha": "1c0f2ceac911e61d96340c54c0aa9793a6df72105eb01568f092dc94a812567b",
+        "seconds": 39.67684512515552,
+        "train_ids_count": 592,
+        "train_ids_sha256": "5651b6e6333a830f066683267edabb890aee42bc9e6b6e6033cce15af84418fa",
+        "heldout_ids_count": 151,
+        "heldout_ids_sha256": "110b0b3289d713c2e11ba56cbadb2f93f9b31f5e6dde2f92a0c542ae876eae31"
+      }
+    },
+    "1060": {
+      "config": {
+        "ElasticNet": {
+          "alpha": 1.0,
+          "family": "ElasticNet",
+          "profile": "pct3",
+          "ratio": 0.1
+        },
+        "SparseENet": {
+          "alpha": 1.0,
+          "family": "SparseENet",
+          "profile": "f3000",
+          "ratio": 0.1
+        },
+        "TissueENet": {
+          "alpha": 1.0,
+          "family": "TissueENet",
+          "lam": 5.0,
+          "profile": "f1000",
+          "ratio": 0.1
+        },
+        "DualRidge": {
+          "alpha": 1.0,
+          "eta": 0.1,
+          "family": "DualRidge",
+          "profile": "h10000"
+        },
+        "StackedBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.3550769608184005,
+            0.09462444494048419,
+            0.0995414631012929,
+            0.45075713113982246
+          ]
+        },
+        "UniformBlend": {
+          "models": [
+            "ElasticNet",
+            "SparseENet",
+            "TissueENet",
+            "DualRidge"
+          ],
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "FS-Ridge": {
+          "family": "FS-Ridge",
+          "profile": "pct3",
+          "alpha": 1000.0
+        }
+      },
+      "audit": {
+        "locked_sha": "f62f1ebfb1c04e709f6cf6ab70590b63cb15b7e5bf602f4c88d1faddf7f27823",
+        "weights_sha": "60c18627562a1d287e8ce1427879f15c8fd1ee74ef36bc7db9aa7dfebf93e2c6",
+        "seconds": 41.252175458939746,
+        "train_ids_count": 755,
+        "train_ids_sha256": "6fbdf1e5932dd6027063c6b0876d3366344546a3d80a509a149d9d08c1d2901a",
+        "heldout_ids_count": 188,
+        "heldout_ids_sha256": "048d596367c402bc0fcd29bcbcf410a92200bed8521003e9c1d1bc72683e2293"
+      }
+    }
+  }
+}

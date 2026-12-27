@@ -1,0 +1,277 @@
+[
+  {
+    "check": "primary split disjoint",
+    "passed": true
+  },
+  {
+    "check": "primary metrics independently recomputed",
+    "passed": true,
+    "max_error": 4.440892098500626e-16
+  },
+  {
+    "check": "primary/1179 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "primary/1054 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "primary/1047 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "primary/1003 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "primary/1005 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "primary/1060 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_01 split disjoint",
+    "passed": true
+  },
+  {
+    "check": "cv_01 metrics independently recomputed",
+    "passed": true,
+    "max_error": 4.440892098500626e-16
+  },
+  {
+    "check": "cv_01/1179 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1054 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1047 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1003 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1005 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_01/1060 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_02 split disjoint",
+    "passed": true
+  },
+  {
+    "check": "cv_02 metrics independently recomputed",
+    "passed": true,
+    "max_error": 4.440892098500626e-16
+  },
+  {
+    "check": "cv_02/1179 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1054 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1047 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1003 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1005 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_02/1060 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_03 split disjoint",
+    "passed": true
+  },
+  {
+    "check": "cv_03 metrics independently recomputed",
+    "passed": true,
+    "max_error": 4.440892098500626e-16
+  },
+  {
+    "check": "cv_03/1179 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1054 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1047 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1003 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1005 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_03/1060 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_04 split disjoint",
+    "passed": true
+  },
+  {
+    "check": "cv_04 metrics independently recomputed",
+    "passed": true,
+    "max_error": 4.440892098500626e-16
+  },
+  {
+    "check": "cv_04/1179 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1054 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1047 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1003 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1005 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_04/1060 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_05 split disjoint",
+    "passed": true
+  },
+  {
+    "check": "cv_05 metrics independently recomputed",
+    "passed": true,
+    "max_error": 4.440892098500626e-16
+  },
+  {
+    "check": "cv_05/1179 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1054 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1047 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1003 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1005 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_05/1060 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_06 split disjoint",
+    "passed": true
+  },
+  {
+    "check": "cv_06 metrics independently recomputed",
+    "passed": true,
+    "max_error": 2.220446049250313e-16
+  },
+  {
+    "check": "cv_06/1179 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1054 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1047 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1003 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1005 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "cv_06/1060 lock/weights",
+    "passed": true
+  },
+  {
+    "check": "FS-Ridge prior seed42 parity",
+    "passed": true,
+    "max_rmse_error": 0.0
+  },
+  {
+    "check": "ElasticNet prior seed42 parity",
+    "passed": true,
+    "max_rmse_error": 0.0
+  },
+  {
+    "check": "AE-MLP prior seed42 parity",
+    "passed": true,
+    "max_rmse_error": 0.0
+  },
+  {
+    "check": "HVG-AE prior seed42 parity",
+    "passed": true,
+    "max_rmse_error": 0.0
+  },
+  {
+    "check": "cv_01 excludes historical test",
+    "passed": true
+  },
+  {
+    "check": "cv_02 excludes historical test",
+    "passed": true
+  },
+  {
+    "check": "cv_03 excludes historical test",
+    "passed": true
+  },
+  {
+    "check": "cv_04 excludes historical test",
+    "passed": true
+  },
+  {
+    "check": "cv_05 excludes historical test",
+    "passed": true
+  },
+  {
+    "check": "cv_06 excludes historical test",
+    "passed": true
+  }
+]

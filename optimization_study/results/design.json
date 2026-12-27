@@ -1,0 +1,107 @@
+{
+  "drugs": [
+    1179,
+    1054,
+    1047,
+    1003,
+    1005,
+    1060
+  ],
+  "tuning_seeds": [
+    3,
+    7,
+    19
+  ],
+  "training_seeds": [
+    11,
+    23,
+    37,
+    42,
+    59,
+    71,
+    83,
+    101,
+    127,
+    149
+  ],
+  "cv_seeds": [
+    11,
+    23,
+    37,
+    42,
+    59,
+    71,
+    83,
+    101,
+    127,
+    149
+  ],
+  "small_grid": [
+    {
+      "selector": "f_reg",
+      "k": 500,
+      "hidden": 64,
+      "latent": 16,
+      "dropout": 0.3,
+      "wd": 0.01
+    },
+    {
+      "selector": "f_reg",
+      "k": 1000,
+      "hidden": 64,
+      "latent": 16,
+      "dropout": 0.3,
+      "wd": 0.03
+    },
+    {
+      "selector": "hvg",
+      "k": 2000,
+      "hidden": 64,
+      "latent": 16,
+      "dropout": 0.4,
+      "wd": 0.03
+    },
+    {
+      "selector": "f_reg",
+      "k": 1000,
+      "hidden": 128,
+      "latent": 16,
+      "dropout": 0.4,
+      "wd": 0.01
+    }
+  ],
+  "residual_grid": [
+    {
+      "hidden": 32,
+      "latent": 8,
+      "dropout": 0.5,
+      "wd": 0.1,
+      "bound": 0.25,
+      "noise": 0.0
+    },
+    {
+      "hidden": 64,
+      "latent": 16,
+      "dropout": 0.3,
+      "wd": 0.03,
+      "bound": 0.5,
+      "noise": 0.0
+    },
+    {
+      "hidden": 64,
+      "latent": 16,
+      "dropout": 0.5,
+      "wd": 0.1,
+      "bound": 0.5,
+      "noise": 0.1
+    }
+  ],
+  "max_epochs": 100,
+  "source_notebook_sha256": "0012cae05fae494bd59ddaf090ff96525c31b0115989b361545234e0df46dac0",
+  "initial_cv_seeds": [
+    11,
+    37,
+    71
+  ],
+  "extension": "Frozen configurations; final training seeds aligned to primary ten seeds"
+}

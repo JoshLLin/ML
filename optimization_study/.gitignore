@@ -1,0 +1,9 @@
+__pycache__/
+.mplconfig/
+*.pkl
+*.log
+results/cv_*/
+results/primary/*/
+results/prior_3seed_evaluation/*/
+round2/results/cv_*/
+round2/results/primary/*/
