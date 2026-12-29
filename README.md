@@ -2,7 +2,7 @@
 
 本实验使用 944 个细胞系的基因表达数据，预测六种药物的连续响应 `LN_IC50`。以 MK-1775（1179）为基准，比较单药预测、共享多个药物任务的预测，以及模型遇到未见癌种时的泛化表现。
 
-[已运行的 Notebook](final.ipynb) · [实验报告 PDF](project/main.pdf) · [LaTeX 源码](project/main.tex) · [报告编译说明](project/README.md)
+[已运行的 Notebook](final.ipynb) · [实验报告 PDF](project/main.pdf) · [报告编译说明](project/README.md) · [完整仓库及 LaTeX 源码](https://github.com/JoshLLin/ML/tree/main/project)
 
 ## 小组成员
 
@@ -18,7 +18,7 @@
 
 ~~~text
 ├── final.ipynb            数据处理、模型训练、评价与可视化
-├── data/                  五份课程数据
+├── data/                  五份课程数据（精简提交包需自行放入）
 ├── check_env.py           环境检查、依赖安装与 JupyterLab 启动
 ├── requirements.txt       主实验依赖及版本
 ├── results/               Notebook 运行后生成的指标、图表和权重
@@ -27,12 +27,14 @@
 │   ├── analyze.py         第一轮结果分析与制图
 │   ├── predict.py         第一轮模型推理
 │   └── round2/            第二轮集成学习、消融实验与结果核验
-└── project/               报告 PDF、LaTeX 源码及图表生成脚本
+└── project/               报告 PDF 与图表生成脚本（完整仓库另含 LaTeX 源码）
 ~~~
 
 ## 实验环境配置与运行
 
-克隆仓库或下载 ZIP 并解压。建议使用 64 位 Python 3.12，也支持 3.11。以下命令均在仓库根目录执行，系统使用 `python3` 时按需替换 `python`。
+克隆仓库或解压提交的 ZIP。建议使用 64 位 Python 3.12，也支持 3.11。以下命令均在 `final.ipynb` 所在目录执行，系统使用 `python3` 时按需替换 `python`。
+
+**运行前准备数据：** 完整 GitHub 仓库已包含课程数据；按课程要求提交的压缩包没有附带数据文件。若 `data/` 为空或不存在，请先按[数据文件路径](#数据文件路径)放置五份课程数据，再执行环境检查及启动命令。
 
 ### 一键配置与启动
 
@@ -59,7 +61,7 @@ python -m jupyterlab final.ipynb
 
 在 JupyterLab 中选择 **Python (ml-final)** 内核。Windows 或 Linux 仅使用 CPU 时，将 `/whl/cu118` 换成 `/whl/cpu`。其他平台见 [PyTorch 安装说明](https://pytorch.org/get-started/previous-versions/#v251)。
 
-### 高级 E 这一章节可独立运行
+### 高级 E 独立运行
 
 高级E的两轮实验可分别运行，CPU 或 GPU 均可。详见[高级 E 实验说明](optimization_study/README.md)。
 
@@ -105,7 +107,7 @@ python optimization_study/round2/analyze_round2.py
 
 ## 数据文件路径
 
-所有路径均相对于 `final.ipynb` 所在的仓库根目录。原始数据来自课程提供的 Cell Model Passports RNA-Seq Summary 和 GDSC2 整理数据。五份文件已包含在 [data/](data/) 目录中。直接克隆仓库或下载仓库 ZIP 并解压即可，无需另行下载数据。
+所有路径均相对于 `final.ipynb` 所在的项目根目录。原始数据来自课程提供的 Cell Model Passports RNA-Seq Summary 和 GDSC2 整理数据。完整 GitHub 仓库已包含五份数据；精简代码提交包按课程要求不重复提交原始数据集。助教若使用精简包，请将课程提供的原始文件放入项目根目录下的 `data/`（如不存在则新建），文件名及相对路径如下。
 
 | 相对路径 | 内容 | 对齐字段 |
 | --- | --- | --- |
@@ -115,7 +117,13 @@ python optimization_study/round2/analyze_round2.py
 | `data/gene_metadata.csv` | 基因编号与基因符号 | `gene_id` |
 | `data/drug_metadata.csv` | 药物编号、名称、通路与响应列名 | `DRUG_ID` |
 
-表达矩阵无需解压。高级 E 直接读取 `expression_matrix.csv.gz`，请保留压缩文件。Notebook 也支持同目录下的 `expression_matrix.csv`，两者同时存在时优先读取后者。
+表达矩阵可直接读取 gzip 压缩文件。Notebook 支持 `expression_matrix.csv` 与 `expression_matrix.csv.gz`，两者同时存在时优先读取前者；高级 E 直接读取 `.csv.gz`。如果课程原件是 `expression_matrix.csv` 且 `data/expression_matrix.csv.gz` 尚不存在，可在项目根目录运行以下命令创建 gzip 文件（保留原始 CSV）：
+
+~~~shell
+python -c "import gzip, shutil; src=open('data/expression_matrix.csv','rb'); dst=gzip.open('data/expression_matrix.csv.gz','xb'); shutil.copyfileobj(src,dst); dst.close(); src.close()"
+~~~
+
+数据放置完成后，运行 `python check_env.py` 核对五份文件的内容摘要与依赖。检查通过后即可运行 `python check_env.py --start`，或手动启动 JupyterLab。若只查看 Notebook 已有输出或核验高级 E 第二轮已有结果，无需重新训练。
 
 ## 运行环境
 
@@ -134,7 +142,7 @@ python optimization_study/round2/analyze_round2.py
 2. 需要重新训练时，在 JupyterLab 的 **Kernel** 菜单选择 **Restart Kernel and Run All Cells**，按顺序运行全部单元。完整运行会更新 `results/` 下的同名文件，若需保留旧结果，请先备份。
 3. 第 1–9 节完成数据划分、训练、验证、配置登记及解释分析。只做开发集实验时在第 9 节结束。第 10–12 节集中计算随机留出集指标并比较模型。第 13 节另做跨癌种五折评估，第 14 节汇总结果。
 4. 运行结束后检查下表所列文件。初级、中级、多任务测试指标表分别应有 12、96、90 行数据。跨癌种折外预测表应有 5,457 行。高级权重清单记录各模型的权重路径、任务顺序、最佳轮次及 SHA-256。
-5. 若需复现报告第六章的拟合集补充分析，先完整运行 Notebook，再进入 `project/`，依次执行 `python fit_interpretation.py`、`python prepare.py` 和 `python figures.py`。若只需编译 PDF，现有图表和表格已足够，可直接按 [编译说明](project/README.md) 操作。
+5. 若需复现报告第六章的拟合集补充分析，先完整运行 Notebook，再进入 `project/`，依次执行 `python fit_interpretation.py`、`python prepare.py` 和 `python figures.py`。若需重新编译 PDF，请使用完整仓库中的 LaTeX 源码与图表素材，并按 [编译说明](project/README.md) 操作。精简提交包已附最终 PDF，无需重新编译。
 
 ## 结果文件
 
