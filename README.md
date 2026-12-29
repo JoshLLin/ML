@@ -12,36 +12,40 @@
 | 宋坤远 | 2411241 | 负责模型稳定性与集成学习方向的两轮扩展实验。第一轮开展多随机种子训练、重复交叉验证及不同模型的稳定性分析，第二轮负责多视图特征构建、集成模型设计、权重优化及细胞系注释消融实验。完成两轮实验的代码实现、结果可视化与统计分析，并独立撰写第七章实验报告。 |
 | 朱信博 | 2411339 | 参与实验前期的数据整理与探索性分析，协助统计各药物的有效样本数量、基因表达缺失情况及药物响应分布。参与不同模型预测结果的整理与对比分析，协助绘制训练损失曲线、预测散点图及模型性能对比图。查阅药物作用机制与潜在生物标志物相关文献，协助分析重要基因与药物敏感性之间的关联，并参与实验代码检查、复现流程整理及报告校对。 |
 
-## 部署与启动
+## 项目目录与代码说明
 
-克隆仓库，或在 GitHub 选择 **Code → Download ZIP** 并解压整个项目。五份数据已放在 [data/](data/) 中。以下命令都在 `final.ipynb` 所在目录执行。两种方式任选其一，启动后均不会自动训练。
+初级、中级和高级 A–C 在 [final.ipynb](final.ipynb) 中运行。高级 E 使用独立的 Python 脚本，见[运行步骤](#高级-e-独立运行)。
 
-### 快速部署
-
-建议使用 **64 位 Python 3.12**，也支持 3.11。在 Windows 上，进入解压后的项目目录，双击 **[start.cmd](start.cmd)** 即可检查环境并打开实验。只想核对数据和依赖时，双击 **[check_env.cmd](check_env.cmd)**。
-
-| 需求 | Windows 双击 | 命令行（Windows、macOS、Linux） |
-| --- | --- | --- |
-| 只检查环境和数据 | [check_env.cmd](check_env.cmd) | `python check_env.py` |
-| 检查后打开 Notebook（一键启动，推荐） | [start.cmd](start.cmd) | `python check_env.py --start` |
-| 创建独立虚拟环境 `.venv` | 使用右侧命令 | `python check_env.py --setup` |
-
-如果系统使用 `python3` 命令，请把表中的 `python` 换成 `python3`。
-
-- **只检查**环境和数据，不安装依赖。
-- **一键启动（推荐）**会自动补齐缺少的依赖，然后打开 Notebook。
-- **仅部署**会在独立环境 `.venv` 中安装依赖，不打开 Notebook。
-
-### 手动部署（Conda）
-
-**已有可用环境**时，在 Anaconda Prompt 或已配置 Conda 的终端中运行 `conda activate 环境名`，将“环境名”换成实际名称。执行下面的检查命令，通过后启动 JupyterLab，打开 `final.ipynb` 并选择该环境的内核。
-
-~~~shell
-python check_env.py
-jupyter lab
+~~~text
+├── final.ipynb            数据处理、模型训练、评价与可视化
+├── data/                  五份课程数据
+├── check_env.py           环境检查、依赖安装与 JupyterLab 启动
+├── requirements.txt       主实验依赖及版本
+├── results/               Notebook 运行后生成的指标、图表和权重
+├── optimization_study/    高级 E
+│   ├── study.py           第一轮多随机种子训练与交叉验证
+│   ├── analyze.py         第一轮结果分析与制图
+│   ├── predict.py         第一轮模型推理
+│   └── round2/            第二轮集成学习、消融实验与结果核验
+└── project/               报告 PDF、LaTeX 源码及图表生成脚本
 ~~~
 
-**从头复现原实验环境**时，在装有 Conda 和兼容 NVIDIA 驱动的 Windows 电脑上执行以下命令。这里使用原实验的 Python 3.12.3 和 CUDA 11.8 版 PyTorch，其余依赖版本见 [requirements.txt](requirements.txt)。
+## 实验环境配置与运行
+
+克隆仓库或下载 ZIP 并解压。建议使用 64 位 Python 3.12，也支持 3.11。以下命令均在仓库根目录执行，系统使用 `python3` 时按需替换 `python`。
+
+### 一键配置与启动
+
+| 需求 | Windows 双击 | 命令行 |
+| --- | --- | --- |
+| 按需安装依赖并打开 Notebook（推荐） | [start.cmd](start.cmd) | `python check_env.py --start` |
+| 仅检查环境和数据 | [check_env.cmd](check_env.cmd) | `python check_env.py` |
+| 在 `.venv` 中安装依赖并复查 | — | `python check_env.py --setup` |
+
+
+### 手动配置环境（Conda）
+
+已有可用环境时，激活后运行 `python check_env.py`，再运行 `python -m jupyterlab final.ipynb`。新建 CUDA 11.8 环境可使用以下命令。
 
 ~~~powershell
 conda create -n ml-final python=3.12.3 -y
@@ -53,9 +57,35 @@ python check_env.py
 python -m jupyterlab final.ipynb
 ~~~
 
-在 JupyterLab 中选择 **Python (ml-final)** 内核。以后只需在仓库根目录运行 `conda activate ml-final` 和 `python -m jupyterlab final.ipynb`。
+在 JupyterLab 中选择 **Python (ml-final)** 内核。Windows 或 Linux 仅使用 CPU 时，将 `/whl/cu118` 换成 `/whl/cpu`。其他平台见 [PyTorch 安装说明](https://pytorch.org/get-started/previous-versions/#v251)。
 
-没有 NVIDIA GPU 的 Windows 或 Linux 电脑可将上方安装 PyTorch 命令中的 `/whl/cu118` 换成 `/whl/cpu`。其他平台可参考 [PyTorch 2.5.1 安装说明](https://pytorch.org/get-started/previous-versions/#v251)。Notebook 自动检测 CUDA，没有可用 GPU 时使用 CPU，完整训练耗时会更长。
+### 高级 E 这一章节可独立运行
+
+高级E的两轮实验可分别运行，CPU 或 GPU 均可。详见[高级 E 实验说明](optimization_study/README.md)。
+
+- **已有项目环境**时直接激活。使用 `.venv` 时，Windows PowerShell 执行 `.\.venv\Scripts\Activate.ps1`，macOS/Linux 执行 `source .venv/bin/activate`。
+- **仅安装高级 E 依赖**时运行 `python -m pip install -r optimization_study/requirements.txt`。
+
+**只核验第二轮结果可运行以下指令：**
+
+~~~shell
+python optimization_study/round2/export_results.py --verify --bootstrap
+~~~
+
+**重新训练与分析**会更新对应目录下的结果文件：
+
+~~~shell
+# 第一轮：多随机种子训练与稳定性分析
+python optimization_study/study.py --stage all
+python optimization_study/analyze.py
+
+# 第二轮：集成学习、元数据消融与结果分析
+python optimization_study/round2/round2.py --jobs all
+python optimization_study/round2/ablate_metadata.py --jobs all
+python optimization_study/round2/analyze_round2.py
+~~~
+
+查看[第一轮结果](optimization_study/RESULTS.md)和[第二轮结果](optimization_study/round2/RESULTS.md)。训练后的模型可分别用 [predict.py](optimization_study/predict.py) 和 [predict_round2.py](optimization_study/round2/predict_round2.py) 进行推理。
 
 ## 实际完成的实验层次及研究方向
 
@@ -71,7 +101,7 @@ python -m jupyterlab final.ipynb
 | 高级 a | 多药物联合预测 | 用掩码损失处理缺失标签，比较独立网络、参数共享模型与多门控混合专家模型，分析辅助任务和逐药正负迁移 | 8、10、12 |
 | 高级 b | 跨癌症类型泛化 | 按癌种分组做五折验证，在相同细胞系上比较随机划分与癌种留出结果，分析各组样本量与预测偏差 | 13–14 |
 | 高级 c | 模型可解释性与潜在生物标志物 | 比较线性系数、输入梯度与重复置换结果，通过开发集五折重训检验基因排序稳定性，分析潜在维度与表达的关联 | 9、14 |
-| 高级 e | 模型稳定性与集成学习 | 通过多随机种子训练和重复嵌套交叉验证评估模型稳定性，比较稀疏正则化与多视图集成方法，并开展元数据消融实验 | [`optimization_study/`](optimization_study/)、[报告第七章](project/main.pdf#page=19) |
+| 高级 e | 模型稳定性与集成学习 | 通过多随机种子训练和重复嵌套交叉验证评估模型稳定性，比较稀疏正则化与多视图集成方法，并开展元数据消融实验 | [代码](optimization_study/)、[独立运行](#高级-e-独立运行)、[报告第七章](project/main.pdf#page=21) |
 
 ## 数据文件路径
 
@@ -85,22 +115,22 @@ python -m jupyterlab final.ipynb
 | `data/gene_metadata.csv` | 基因编号与基因符号 | `gene_id` |
 | `data/drug_metadata.csv` | 药物编号、名称、通路与响应列名 | `DRUG_ID` |
 
-表达矩阵以 gzip 无损压缩。Notebook 和报告脚本直接读取压缩文件，无需安装 Git LFS 或手动解压矩阵。若同目录下已有 `expression_matrix.csv`，程序优先读取该文件。
+表达矩阵无需解压。高级 E 直接读取 `expression_matrix.csv.gz`，请保留压缩文件。Notebook 也支持同目录下的 `expression_matrix.csv`，两者同时存在时优先读取后者。
 
 ## 运行环境
 
-| 项目 | 本次实验环境 |
+| 项目 | Notebook 实验环境 |
 | --- | --- |
 | 系统与设备 | Windows，NVIDIA GeForce RTX 4060 Laptop GPU |
 | Python 与深度学习 | Python 3.12.3，PyTorch 2.5.1（CUDA 11.8） |
 | 数据处理与建模 | NumPy 1.26.4，pandas 2.2.2，SciPy 1.16.3，scikit-learn 1.5.1 |
 | 绘图与交互 | Matplotlib 3.9.2，JupyterLab 4.5.9，IPython 8.27.0，ipykernel 6.31.0 |
 
-硬件或库版本不同可能造成少量数值差异。
+高级 E 使用 macOS 和 CPU，详见[环境记录](optimization_study/results/environment.json)。硬件或库版本不同可能造成少量数值差异。
 
-## 复现实验步骤
+## Notebook 复现步骤
 
-1. 按[部署与启动](#部署与启动)中的任一方式打开 `final.ipynb`。快速部署时使用项目环境的 Python 内核，手动配置时选择对应的 Conda 内核。只核对已有输出时，直接查看即可。
+1. 按[实验环境配置与运行](#实验环境配置与运行)打开 `final.ipynb`，选择对应的 Python 内核。只核对已有输出时，直接查看即可。
 2. 需要重新训练时，在 JupyterLab 的 **Kernel** 菜单选择 **Restart Kernel and Run All Cells**，按顺序运行全部单元。完整运行会更新 `results/` 下的同名文件，若需保留旧结果，请先备份。
 3. 第 1–9 节完成数据划分、训练、验证、配置登记及解释分析。只做开发集实验时在第 9 节结束。第 10–12 节集中计算随机留出集指标并比较模型。第 13 节另做跨癌种五折评估，第 14 节汇总结果。
 4. 运行结束后检查下表所列文件。初级、中级、多任务测试指标表分别应有 12、96、90 行数据。跨癌种折外预测表应有 5,457 行。高级权重清单记录各模型的权重路径、任务顺序、最佳轮次及 SHA-256。
