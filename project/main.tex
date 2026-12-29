@@ -3,27 +3,49 @@
 \documentclass[a4paper,UTF8,zihao=-4,fontset=windows]{ctexart}
 \usepackage[left=2.3cm,right=2.3cm,top=2.55cm,bottom=2.45cm,headheight=16pt,headsep=15pt,footskip=26pt]{geometry}
 \usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array,fancyhdr,lastpage,caption,listings}
-\usepackage[table]{xcolor}
+\usepackage{xcolor}
 \usepackage{hyperref}
 \setmainfont{Times New Roman}
 \setmonofont{Consolas}[Scale=0.91]
 \definecolor{nku}{HTML}{702B59}
-\definecolor{ink}{HTML}{233B53}
-\definecolor{sea}{HTML}{076C68}
-\definecolor{muted}{HTML}{43566B}
-\definecolor{light}{HTML}{EFF4F7}
-\definecolor{emphrow}{HTML}{E4F3F0}
-\hypersetup{pdftitle={基于高维基因表达数据的癌症药物敏感性预测},pdfauthor={林泽森、宋坤远、朱信博},pdfsubject={机器学习及应用综合实验报告},bookmarksnumbered=true,colorlinks=true,linkcolor=black,citecolor=sea,urlcolor=sea}
+\hypersetup{pdftitle={基于高维基因表达数据的癌症药物敏感性预测},pdfauthor={林泽森、宋坤远、朱信博},pdfsubject={机器学习及应用综合实验报告},bookmarksnumbered=true,linktoc=all,hidelinks}
+\pdfstringdefDisableCommands{\def\quad{ }}
 \urlstyle{same}
 \graphicspath{{photos/}}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small\kaishu\color{muted}南开大学计算机学院}
-\fancyhead[R]{\small\kaishu\color{muted}药物敏感性预测}
-\fancyfoot[C]{\small\color{muted}\thepage\enspace /\enspace \pageref*{LastPage}}
+\fancyhead[L]{\small\kaishu 南开大学计算机学院}
+\fancyhead[R]{\small\kaishu 药物敏感性预测}
+\fancyfoot[C]{\small\thepage\enspace /\enspace \pageref*{LastPage}}
 \renewcommand{\headrulewidth}{0.25pt}
 \ctexset{section={name={,、},number=\chinese{section},aftername={},format=\raggedright\heiti\zihao{3},beforeskip=0pt,afterskip=10pt},
 subsection={name={（,）},number=\chinese{subsection},aftername={},format=\raggedright\heiti\zihao{4},beforeskip=8pt,afterskip=4pt}}
-\setcounter{tocdepth}{1}
+\setcounter{tocdepth}{2}
+% 用可选短标题标出目录和书签中的课程编号，正文标题保持原样。
+\newcommand{\experiment}[2]{\section[#2]{#1\quad #2}}
+\newcommand{\advancedexperiment}[2]{\section[高级#1：#2]{高级实验 #1\quad #2}}
+\newcommand{\taskpart}[2]{\subsection[#1：#2]{#2}}
+\makeatletter
+\newcommand{\report@entry}[5]{%
+  \par\begingroup
+    #1\relax\@tempdima=#3\relax
+    \nointerlineskip
+    \hbox to \linewidth{\strut\hskip #2\relax #4\enspace
+      \leaders\hbox to 5pt{\hss.\hss}\hfill
+      \makebox[24pt][r]{#5}}%
+  \endgroup}
+\renewcommand{\l@section}[2]{%
+  \report@entry{\fontsize{11.8pt}{16.4pt}\selectfont\heiti}{0pt}{2.1em}{#1}{#2}}
+\renewcommand{\l@subsection}[2]{%
+  \report@entry{\fontsize{10.4pt}{13.35pt}\selectfont}{16pt}{3.1em}{#1}{#2}}
+\renewcommand{\tableofcontents}{%
+  \begingroup
+    \pdfbookmark[1]{目录}{reporttoc}%
+    \linespread{1}\selectfont\setlength{\parskip}{0pt}%
+    \centerline{\heiti\zihao{3}\contentsname}%
+    \vskip 9pt
+    \@starttoc{toc}%
+  \endgroup}
+\makeatother
 \setlength{\parindent}{2em}
 \setlength{\parskip}{3.2pt}
 \linespread{1.05}
@@ -39,15 +61,15 @@ subsection={name={（,）},number=\chinese{subsection},aftername={},format=\ragg
 \NewDocumentEnvironment{stats}{m m m +b}{\par\begingroup\noindent\begin{minipage}{\linewidth}
   \centering\small\captionsetup{position=top}\captionof{table}{#1}\label{tab:#2}
   \renewcommand{\arraystretch}{1.17}\setlength{\tabcolsep}{4pt}
-  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#3@{}}\toprule\rowcolor{light}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#3@{}}\toprule
   #4\bottomrule\end{tabular*}\end{minipage}\endgroup\par}{}
-\newcommand{\remark}[1]{\par{\noindent\small\color{muted}#1\par}}
+\newcommand{\remark}[1]{\par{\noindent\small #1\par}}
 \newcommand{\key}[1]{\textbf{#1}\quad}
 \newcommand{\fn}[1]{\texttt{\detokenize{#1}}}
 \newcommand{\dv}{\ensuremath{\Delta\mathrm{RMSE}}}
-\lstset{language=Python,basicstyle=\ttfamily\small,keywordstyle=\color{sea}\bfseries,
- commentstyle=\color{muted},stringstyle=\color{nku},numbers=left,numberstyle=\scriptsize\color{muted},
- numbersep=7pt,xleftmargin=1.6em,frame=single,rulecolor=\color{ink!18},backgroundcolor=\color{light!40},
+\lstset{language=Python,basicstyle=\ttfamily\small,keywordstyle=\bfseries,
+ numbers=left,numberstyle=\scriptsize,
+ numbersep=7pt,xleftmargin=1.6em,frame=single,
  framesep=4pt,columns=fullflexible,keepspaces=true,showstringspaces=false,breaklines=true,
  aboveskip=6pt,belowskip=5pt,tabsize=4}
 \newcommand{\excerpt}[1]{\lstinputlisting{snippets/#1.py}}

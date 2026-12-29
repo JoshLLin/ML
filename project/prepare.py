@@ -34,14 +34,14 @@ rows=[]
 for d in D+[None]:
     g=bs[bs.DRUG_ID==d] if d else bs
     v=g.groupby('Model')[['RMSE','MAE','R²']].mean().loc[['AE-MLP','FS-Ridge']].to_numpy().T.ravel()
-    rows.append([N[d] if d else r'\rowcolor{emphrow}六药均值',*map(f,v)])
+    rows.append([N[d] if d else r'\textbf{六药均值}',*map(f,v)])
 table('basic',rows)
 s=rd(I/'module_b_strategies.csv').groupby('Strategy',sort=False)[['val_rmse','best_epoch','trainable_params','time_s']].mean()
 tags=['预训练后端到端微调','跳过预训练','冻结编码器','预热后分层微调','去噪预训练','预训练后联合优化','从头联合优化','窄网络（64、16）','宽网络（256、64）','层归一化与 GELU']
 table('strategy',[[tags[i],f(v.val_rmse),f'{v.best_epoch:.1f}',f'{v.trainable_params:,.0f}',f'{v.time_s:.2f}'] for i,(_,v) in enumerate(s.iterrows())])
 mid=rd(I/'final_test_metrics.csv')
 summ=mid.groupby('Model',sort=False)[['val_rmse','RMSE','MAE','R²','trainable_params','time_s']].mean()
-tags=['基础 AE-MLP','F 检验 300 列','PCA 64 维','冻结编码器','分层微调','去噪预训练','从头联合训练','层归一化与 GELU','改进 F 检验方案',r'\rowcolor{emphrow}完整 HVG 方案','换为 1,000 列 F 检验','去掉噪声','去层归一化并换 ReLU','去两阶段权重衰减',r'\rowcolor{emphrow}FS-Ridge','FS-ElasticNet']
+tags=['基础 AE-MLP','F 检验 300 列','PCA 64 维','冻结编码器','分层微调','去噪预训练','从头联合训练','层归一化与 GELU','改进 F 检验方案',r'\textbf{完整 HVG 方案}','换为 1,000 列 F 检验','去掉噪声','去层归一化并换 ReLU','去两阶段权重衰减',r'\textbf{FS-Ridge}','FS-ElasticNet']
 assert len(summ)==16 and summ.index[9]=='Improved-HVG (Full)'
 table('all',[[tags[i],*map(f,v.iloc[:4]),f'{v.trainable_params:,.0f}',f'{v.time_s:.3f}'] for i,(_,v) in enumerate(summ.iterrows())])
 h=rd(I/'training_history.csv')
@@ -58,7 +58,7 @@ mv=rd(A/'adv_locked_models.csv').set_index('Model')
 mt=rd(A/'multitask_test_metrics.csv')
 m=mt.pivot(index='DRUG_ID',columns='Model',values='RMSE')
 rows=[]
-for k,lab in zip(['ST-Hard','MT-Hard-6','ST-MMoE','MT-MMoE-6','MT-MMoE-12'],['独立编码器','硬共享六任务','独立专家网络','专家六任务','专家十二任务']):
+for k,lab in zip(['ST-Hard','MT-Hard-6','ST-MMoE','MT-MMoE-6','MT-MMoE-12'],['独立编码器','参数共享模型','独立专家网络','MMoE（6 种药物）','MMoE（12 种药物）']):
     a=k+' (MaxF)';b=k+' (Hybrid)'
     rows.append([lab,f(mv.loc[a,'mean_val_rmse']),f(m[a].mean()),f(mv.loc[b,'mean_val_rmse']),f(m[b].mean()),f'{mv.loc[a,"params"]/1e6:.3f}',f'{mv.loc[a,"time_s"]:.2f}'])
 table('mt',rows)
@@ -67,12 +67,12 @@ tm=mt[mt.Model==hard].set_index('DRUG_ID')
 table('transfer',[[N[d],int(tm.loc[d,'n']),f(m.loc[d,'ST-Hard (MaxF)']),f(m.loc[d,hard]),f(tm.loc[d,'MAE']),f(tm.loc[d,'R²']),pm(m.loc[d,hard]-m.loc[d,'ST-Hard (MaxF)'])] for d in D])
 oo=rd(A/'cross_cancer_metrics.csv')
 ag=oo.groupby('Model',sort=False).mean(numeric_only=True)
-table('group',[[l,f(g.Random_Test_RMSE),f(g.Unseen_SameTestIDs_RMSE),pm(g['ΔRMSE (SameIDs)']),f(g.Unseen_FullOOF_RMSE),f(g['Unseen_FullOOF_R²'])] for l,(_,g) in zip(['FS-Ridge','基础 AE-MLP','完整 HVG','六药硬共享'],ag.iterrows())])
+table('group',[[l,f(g.Random_Test_RMSE),f(g.Unseen_SameTestIDs_RMSE),pm(g['ΔRMSE (SameIDs)']),f(g.Unseen_FullOOF_RMSE),f(g['Unseen_FullOOF_R²'])] for l,(_,g) in zip(['FS-Ridge','基础 AE-MLP','完整 HVG','多药物联合预测模型'],ag.iterrows())])
 z=oo.pivot(index='DRUG_ID',columns='Model',values='ΔRMSE (SameIDs)')
 eta=rd(A/'cross_cancer_eta2.csv').set_index('DRUG_ID')
 table('gaps',[[N[d],f'{eta.loc[d,"ANOVA_eta2 (%)"]:.1f}\\%',*[pm(z.loc[d,m]) for m in ag.index]] for d in D])
 st=rd(A/'stability_fold_pairs.csv').groupby('Model').mean(numeric_only=True)
-table('stability',[[l,t,f'{st.loc[k,"Top30_Jaccard (%)"]:.2f}\\%',f'{st.loc[k,"Spearman_rho"]:.3f}'] for k,l,t in [('Ridge','Ridge','系数绝对值'),('ElasticNet','ElasticNet','系数绝对值'),('ST-Hard','独立网络','输入乘梯度的绝对值均值'),('MT-Hard','硬共享网络','输入乘梯度的绝对值均值')]])
+table('stability',[[l,t,f'{st.loc[k,"Top30_Jaccard (%)"]:.2f}\\%',f'{st.loc[k,"Spearman_rho"]:.3f}'] for k,l,t in [('Ridge','Ridge','系数绝对值'),('ElasticNet','ElasticNet','系数绝对值'),('ST-Hard','独立网络','输入乘梯度的绝对值均值'),('MT-Hard','多任务模型','输入乘梯度的绝对值均值')]])
 at=rd(W/'supplement/fit_attribution.csv')
 lat=rd(W/'supplement/fit_latent.csv').set_index('DRUG_ID')
 p=np.load(W/'supplement/fit_permutation.npz',allow_pickle=False)

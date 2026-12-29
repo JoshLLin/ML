@@ -10,7 +10,7 @@
 latexmk -xelatex -interaction=nonstopmode -halt-on-error -no-shell-escape main.tex
 ~~~
 
-也可以依次运行 `xelatex main.tex`、`bibtex main`、`xelatex main.tex`、`xelatex main.tex`。目录页为正文第 1 页，PDF 第 1 页为封面。工程使用 `photos/NKU.png` 和 14 幅结果图，16 份外部表格及 4 张正文内的表格。前六章的代码摘录来自 [原 Notebook](../final.ipynb)，第七章的摘录来自 [round2.py](../optimization_study/round2/round2.py)。行号在各段内重新开始。
+也可以依次运行 `xelatex main.tex`、`bibtex main`、`xelatex main.tex`、`xelatex main.tex`。PDF 前三页依次为封面、摘要和目录，第一章从 PDF 第 4 页（页脚第 3 页）开始。目录按《综合实验.md》标出各章和小节对应的要求，标题和页码都可点击。工程使用 `photos/NKU.png` 和 14 幅结果图，16 份外部表格及 4 张正文内的表格。前六章的代码摘录来自 [原 Notebook](../final.ipynb)，第七章的摘录来自 [round2.py](../optimization_study/round2/round2.py)。行号在各段内重新开始。
 
 ## 用现有结果重建图表
 
@@ -25,7 +25,7 @@ $python = 'D:\Users\Lenovo\anaconda3\python.exe'
 latexmk -xelatex -interaction=nonstopmode -halt-on-error -no-shell-escape main.tex
 ~~~
 
-1. [fit_interpretation.py](fit_interpretation.py) 检查已锁定硬共享权重与 MaxF 特征表的 SHA-256，按已保存划分只载入 604 个拟合细胞系的表达与标签。使用原网络推理，另拟合 Ridge 作为解释对照。不会更新原网络，也不会重新评价测试集。脚本生成的三个补充文件保存在 `supplement/`。若本地已有这些文件，可跳过第一条 Python 命令。
+1. [fit_interpretation.py](fit_interpretation.py) 核对多任务模型权重文件与 MaxF 特征表的 SHA-256 校验值，按已保存划分只载入 604 个拟合细胞系的表达与标签。使用原网络推理，另拟合 Ridge 作为解释对照。不会更新原网络，也不会重新评价测试集。脚本生成的三个补充文件保存在 `supplement/`。若本地已有这些文件，可跳过第一条 Python 命令。
 2. [prepare.py](prepare.py) 读取原实验及补充数据，在 `tables` 和 `snippets` 中生成表格和代码摘录。检查重复置换记录的均值与样本标准差。三个固定表格为 PCA 维度、搜索空间和分折样本数，直接排在正文内。
 3. [figures.py](figures.py) 将训练曲线、逐药差值、分组偏差和归因画到 `photos`。曲线按原记录的模型标识、阶段及最佳轮次提取。图形依赖本机中文字体。
 4. [extension.py](extension.py) 读取 [扩展实验](../optimization_study/README.md) 的汇总表、逐次训练记录和压缩预测，核验第二轮的样本划分、RMSE、MAE 和 R²，生成图 12–14、表 19–20 和集成代码摘录。表 18 直接写在第七章内。只重建第七章时，运行 `python -X utf8 extension.py` 后重新编译即可，无需训练或下载权重。

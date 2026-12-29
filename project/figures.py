@@ -96,7 +96,7 @@ save(f,'factors')
 h=rd(A/'adv_training_history.csv')
 f,axes=plt.subplots(1,2,figsize=(7.35,2.28),layout='constrained')
 for a,key,title in zip(axes,['validation_reconstruction_mse','validation_rmse'],['验证集重构 MSE','六药平均验证 RMSE']):
- for i,(m,tag) in enumerate([('MT-Hard-6 (MaxF)','硬共享'),('MT-MMoE-6 (MaxF)','六任务专家'),('MT-MMoE-12 (MaxF)','十二任务专家')]):
+ for i,(m,tag) in enumerate([('MT-Hard-6 (MaxF)','参数共享模型'),('MT-MMoE-6 (MaxF)','MMoE（6 种药物）'),('MT-MMoE-12 (MaxF)','MMoE（12 种药物）')]):
   g=h[(h.Model==m)&(h.metric==key)]
   co=[navy,red,teal][i]; a.plot(g.epoch,g.value,label=tag,c=co,lw=1.25)
   r=g.loc[g.value.idxmin()];a.scatter(r.epoch,r.value,s=23,color=co,zorder=4,edgecolors='white',linewidth=.45)
@@ -113,13 +113,13 @@ for i,r in g.iterrows():
  a.text(.17,i,f'{r.delta_rmse:+.4f}',va='center',ha='left',color=col,fontsize=8.7)
 a.set_yticks(range(6),g.Drug);a.invert_yaxis();a.grid(False);a.grid(True,axis='x')
 a.set_xlim(-.18,.225);a.set_xticks(np.arange(-.15,.16,.05))
-a.set_xlabel('测试 RMSE 差值（硬共享减独立模型）')
+a.set_xlabel('测试 RMSE 差值（联合训练 − 独立训练）')
 save(f,'transfer')
 t=rd(A/'cross_cancer_pd0325901_lineages.csv').iloc[:8].copy()
 f,a=plt.subplots(figsize=(7.35,3.05),layout='constrained')
 cns=['非小细胞肺癌','小细胞肺癌','黑色素瘤','乳腺癌','结直肠癌','卵巢癌','B 细胞非霍奇金淋巴瘤','胶质母细胞瘤']
 for i,r in t.iterrows():a.plot([r.q25,r.q75],[i,i],c=pale,lw=5,solid_capstyle='butt',label='实测四分位区间' if i==0 else None)
-for key,lab,c,m,dy in [('obs_mean','实测均值',navy,'o',0),('FS-Ridge_pred_mean','岭回归',teal,'s',-.16),('MT-Hard-6 (MaxF)_pred_mean','硬共享',red,'^',.16)]:
+for key,lab,c,m,dy in [('obs_mean','实测均值',navy,'o',0),('FS-Ridge_pred_mean','岭回归',teal,'s',-.16),('MT-Hard-6 (MaxF)_pred_mean','多任务模型',red,'^',.16)]:
  a.scatter(t[key],np.arange(len(t))+dy,label=lab,c=c,marker=m,s=23,zorder=5)
 a.set_ylim(7.6,-.63);a.set_yticks(range(8),[f'{ct}（{n}）' for ct,n in zip(cns,t.n)])
 a.grid(False);a.grid(True,axis='x');a.set_xlabel('PD0325901  的  LN_IC50')

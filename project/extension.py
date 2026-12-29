@@ -153,7 +153,7 @@ def blend_results():
         index=["repeat","fold"], columns="Model", values="RMSE")
     wins = folds.lt(folds[BASE].min(axis=1), axis=0).sum()
     np.testing.assert_array_equal(wins[MODELS], stats.wins_vs_both)
-    table("blend_results", [[(r"\rowcolor{emphrow}" if m == "StackedBlend" else "")+m, *metrics(row),
+    table("blend_results", [[r"\textbf{StackedBlend}" if m == "StackedBlend" else m, *metrics(row),
                               "—" if m in BASE else f"{int(wins[m])}/10"] for m, row in stats.iterrows()])
     fig, (a,b) = plt.subplots(1, 2, figsize=(7.45,2.58), layout="constrained")
     fig.get_layout_engine().set(wspace=.07)
